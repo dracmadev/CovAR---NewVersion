@@ -43,7 +43,11 @@
             "m_Id": "11cd4911fa944b03818a09ab6dcfc94d"
         }
     ],
-    "m_Keywords": [],
+    "m_Keywords": [
+        {
+            "m_Id": "47d244a3a49c4710b66e295be2ebfdb6"
+        }
+    ],
     "m_Dropdowns": [],
     "m_CategoryData": [
         {
@@ -1604,6 +1608,31 @@
 }
 
 {
+    "m_SGVersion": 1,
+    "m_Type": "UnityEditor.ShaderGraph.ShaderKeyword",
+    "m_ObjectId": "47d244a3a49c4710b66e295be2ebfdb6",
+    "m_Guid": {
+        "m_GuidSerialized": "c2c9a7cc-92b1-43e8-820f-a24f9cd5ff9e"
+    },
+    "m_Name": "NO Enviromental Reflections",
+    "m_DefaultRefNameVersion": 1,
+    "m_RefNameGeneratedByDisplayName": "NO Enviromental Reflections",
+    "m_DefaultReferenceName": "_NO_ENVIROMENTAL_REFLECTIONS",
+    "m_OverrideReferenceName": "_ENVIRONMENTREFLECTIONS_OFF",
+    "m_GeneratePropertyBlock": true,
+    "m_UseCustomSlotLabel": false,
+    "m_CustomSlotLabel": "",
+    "m_DismissedVersion": 0,
+    "m_KeywordType": 0,
+    "m_KeywordDefinition": 0,
+    "m_KeywordScope": 0,
+    "m_KeywordStages": 63,
+    "m_Entries": [],
+    "m_Value": 0,
+    "m_IsEditable": true
+}
+
+{
     "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.Vector4MaterialSlot",
     "m_ObjectId": "489e04de580a4b6bae5416630ada4be7",
@@ -1806,6 +1835,9 @@
     "m_ChildObjectList": [
         {
             "m_Id": "80b42be34e02471ab3d5b5929aa91bf5"
+        },
+        {
+            "m_Id": "47d244a3a49c4710b66e295be2ebfdb6"
         }
     ]
 }

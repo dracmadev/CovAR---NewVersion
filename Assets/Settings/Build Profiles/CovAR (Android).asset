@@ -171,7 +171,15 @@ MonoBehaviour:
     - line: '|   visionOSBundleVersion: 1.0'
     - line: '|   tvOSBundleVersion: 1.0'
     - line: '|   bundleVersion: 1.84'
-    - line: '|   preloadedAssets: []'
+    - line: '|   preloadedAssets:'
+    - line: '|   - {fileID: 8173619110052085635, guid: c515a27da07e9f644850235d5527cd08,
+        type: 2}'
+    - line: '|   - {fileID: 11400000, guid: 8432b1f69b5ca8a43ac9d773c23af13b, type:
+        2}'
+    - line: '|   - {fileID: 4800000, guid: c9f956787b1d945e7b36e0516201fc76, type:
+        3}'
+    - line: '|   - {fileID: 4800000, guid: 0945859e5a1034c2cb6dce53cb4fb899, type:
+        3}'
     - line: '|   metroInputSource: 0'
     - line: '|   wsaTransparentSwapchain: 0'
     - line: '|   m_HolographicPauseOnTrackingLoss: 1'
@@ -1114,8 +1122,8 @@ MonoBehaviour:
     - line: '|       PrivateNetworkClientServer: False'
     - line: '|       InternetClientServer: False'
     - line: '|       VideosLibrary: False'
-    - line: '|       BackgroundMediaPlayback: False'
     - line: '|       Objects3D: False'
+    - line: '|       InternetClient: True'
     - line: '|       RemoteSystem: False'
     - line: '|       BlockedChatMessages: False'
     - line: '|       PhoneCall: False'
@@ -1136,9 +1144,9 @@ MonoBehaviour:
     - line: '|       PointOfService: False'
     - line: '|       RecordedCallsFolder: False'
     - line: '|       Contacts: False'
-    - line: '|       InternetClient: True'
     - line: '|       Proximity: False'
     - line: '|       CodeGeneration: False'
+    - line: '|       BackgroundMediaPlayback: False'
     - line: '|       EnterpriseAuthentication: False'
     - line: '|   metroTargetDeviceFamilies:'
     - line: '|     Desktop: False'

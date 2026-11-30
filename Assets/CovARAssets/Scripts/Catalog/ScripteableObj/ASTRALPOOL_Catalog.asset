@@ -191,29 +191,29 @@ MonoBehaviour:
           _MaterialSprite: {fileID: 21300000, guid: 2f2cba345e762df4387f0653531cf78f,
             type: 3}
           _MaterialKey: Catalog.Material.White
-          _Material01: {fileID: 2100000, guid: cd8e451114534d347a2f11e8ad183a28, type: 2}
-          _Material02: {fileID: 2100000, guid: 9a97f70798011ec49aa4958f6dc0b73c, type: 2}
+          _Material01: {fileID: 2100000, guid: 18a8641d7e0427b4a950225a9c278fb9, type: 2}
+          _Material02: {fileID: 2100000, guid: 6c3c810323d607a4eb1bcb21c15035da, type: 2}
           _Material03: {fileID: 0}
         - _MaterialType: 3
           _MaterialSprite: {fileID: 21300000, guid: 26fb8d687fb92cc48bff4e0d35d8eb1e,
             type: 3}
           _MaterialKey: Catalog.Material.Gray
-          _Material01: {fileID: 2100000, guid: c0bfdef7ef786a946b733de70910e275, type: 2}
-          _Material02: {fileID: 2100000, guid: dd1f88649cd51ee478906b4de84fbee0, type: 2}
+          _Material01: {fileID: 2100000, guid: f8394b4edf6870b4f8ac5e967826c2ed, type: 2}
+          _Material02: {fileID: 2100000, guid: c0c7ef2b53fe72c46a0f9a0a0717b1b9, type: 2}
           _Material03: {fileID: 0}
         - _MaterialType: 5
           _MaterialSprite: {fileID: 21300000, guid: be81af7a6802f0e4e8e35827b05bb6aa,
             type: 3}
           _MaterialKey: Catalog.Material.Sand
-          _Material01: {fileID: 2100000, guid: d45e79cdf0ba27c40973f9b279a1cabf, type: 2}
-          _Material02: {fileID: 2100000, guid: cd78c98d40e3e9c49a49ef04ab242d12, type: 2}
+          _Material01: {fileID: 2100000, guid: 8de39ebc827e5b741be7af980d4a9ea9, type: 2}
+          _Material02: {fileID: 2100000, guid: ed8285de8f54e2949b9123e226d28420, type: 2}
           _Material03: {fileID: 0}
         - _MaterialType: 6
           _MaterialSprite: {fileID: 21300000, guid: 5c004e4950753764a9ee00827b1a6c7f,
             type: 3}
           _MaterialKey: Catalog.Material.Wood
           _Material01: {fileID: 2100000, guid: f18dd974323b4e244be5fea1a955733f, type: 2}
-          _Material02: {fileID: 2100000, guid: 9a97f70798011ec49aa4958f6dc0b73c, type: 2}
+          _Material02: {fileID: 2100000, guid: 6c3c810323d607a4eb1bcb21c15035da, type: 2}
           _Material03: {fileID: 0}
     - _ProductType: 3
       _ProductSprite: {fileID: 21300000, guid: 1c50dde9505c7d64090686b5e81247b8, type: 3}
@@ -271,22 +271,22 @@ MonoBehaviour:
           _MaterialSprite: {fileID: 21300000, guid: 91d2b40252619bc4498d6b4985f69d72,
             type: 3}
           _MaterialKey: Catalog.Material.White
-          _Material01: {fileID: 2100000, guid: 9a97f70798011ec49aa4958f6dc0b73c, type: 2}
-          _Material02: {fileID: 2100000, guid: 9a97f70798011ec49aa4958f6dc0b73c, type: 2}
+          _Material01: {fileID: 2100000, guid: 9848f5cbd860616428496b951e4df689, type: 2}
+          _Material02: {fileID: 2100000, guid: 9848f5cbd860616428496b951e4df689, type: 2}
           _Material03: {fileID: 0}
         - _MaterialType: 3
           _MaterialSprite: {fileID: 21300000, guid: 11e6f3993ec7bfe4a92c4af4b3c32334,
             type: 3}
           _MaterialKey: Catalog.Material.Gray
-          _Material01: {fileID: 2100000, guid: dd1f88649cd51ee478906b4de84fbee0, type: 2}
-          _Material02: {fileID: 2100000, guid: 9a97f70798011ec49aa4958f6dc0b73c, type: 2}
+          _Material01: {fileID: 2100000, guid: 21b476d6f6b773c4cb61f62136b2c7ed, type: 2}
+          _Material02: {fileID: 2100000, guid: 9848f5cbd860616428496b951e4df689, type: 2}
           _Material03: {fileID: 0}
         - _MaterialType: 6
           _MaterialSprite: {fileID: 21300000, guid: c912ac97500f5fd46adc903139e5ba48,
             type: 3}
           _MaterialKey: Catalog.Material.Wood
           _Material01: {fileID: 2100000, guid: ae609c23b230e314ba2940a69291e991, type: 2}
-          _Material02: {fileID: 2100000, guid: 9a97f70798011ec49aa4958f6dc0b73c, type: 2}
+          _Material02: {fileID: 2100000, guid: 9848f5cbd860616428496b951e4df689, type: 2}
           _Material03: {fileID: 0}
       - _ModelType: 10
         _ModelGeneralType: 2
@@ -298,22 +298,22 @@ MonoBehaviour:
           _MaterialSprite: {fileID: 21300000, guid: 063d8cc8963f4bd43b578ade7ac20773,
             type: 3}
           _MaterialKey: Catalog.Material.White
-          _Material01: {fileID: 2100000, guid: 9a97f70798011ec49aa4958f6dc0b73c, type: 2}
-          _Material02: {fileID: 2100000, guid: 9a97f70798011ec49aa4958f6dc0b73c, type: 2}
+          _Material01: {fileID: 2100000, guid: 9848f5cbd860616428496b951e4df689, type: 2}
+          _Material02: {fileID: 2100000, guid: 9848f5cbd860616428496b951e4df689, type: 2}
           _Material03: {fileID: 0}
         - _MaterialType: 3
           _MaterialSprite: {fileID: 21300000, guid: 89efdbc6e1d394e439cf522b9e9cb0f1,
             type: 3}
           _MaterialKey: Catalog.Material.Gray
-          _Material01: {fileID: 2100000, guid: dd1f88649cd51ee478906b4de84fbee0, type: 2}
-          _Material02: {fileID: 2100000, guid: 9a97f70798011ec49aa4958f6dc0b73c, type: 2}
+          _Material01: {fileID: 2100000, guid: 21b476d6f6b773c4cb61f62136b2c7ed, type: 2}
+          _Material02: {fileID: 2100000, guid: 9848f5cbd860616428496b951e4df689, type: 2}
           _Material03: {fileID: 0}
         - _MaterialType: 6
           _MaterialSprite: {fileID: 21300000, guid: d51f7e616313c344abc880758b23d435,
             type: 3}
           _MaterialKey: Catalog.Material.Wood
           _Material01: {fileID: 2100000, guid: ae609c23b230e314ba2940a69291e991, type: 2}
-          _Material02: {fileID: 2100000, guid: 9a97f70798011ec49aa4958f6dc0b73c, type: 2}
+          _Material02: {fileID: 2100000, guid: 9848f5cbd860616428496b951e4df689, type: 2}
           _Material03: {fileID: 0}
         - _MaterialType: 0
           _MaterialSprite: {fileID: 21300000, guid: 67f02029bd1ec0e41a6d11bdfcfea479,
