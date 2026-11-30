@@ -477,6 +477,10 @@ public class ARObjectManager : MonoBehaviour
 
     ////////////////////////////////////////////////////// GETTERS /////////////////////////////////////////////////////////////////////
 
+    public Material GetCurrentSelectedUnityMaterial()
+    {
+        return _CurrentMaterialSelected._Material01;
+    }
     public Camera GetARCamera()
     {
         return _ARCamera;

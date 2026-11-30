@@ -1563,6 +1563,8 @@ public class ARObjectScript : MonoBehaviour
         CreateFabricCoverEndSecuritySystems();
         CreateFabricCoverStartSecuritySystems();
 
+        RefreshSpecificPartsColliders();
+
         if (_fabricCoverFeedbackText != null)
         {
             _fabricCoverFeedbackText.GetComponent<TMP_Text>().text = currentSliderValue.ToString("F2") + "m";
@@ -1742,6 +1744,8 @@ public class ARObjectScript : MonoBehaviour
         {
             _fabricCoverFeedbackText.GetComponent<TMP_Text>().text = newLenght.ToString("F2") + "m";
         }
+
+        RefreshSpecificPartsColliders();
     }
 
     /////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
@@ -1812,6 +1816,24 @@ public class ARObjectScript : MonoBehaviour
 
                 boneObj.transform.localPosition = new Vector3( currentWidth * 100f, bonePos.y, bonePos.z);
             }
+
+            Material selectedMaterial = _ARObjectManager.GetCurrentSelectedUnityMaterial();
+
+            if (selectedMaterial != null)
+            {
+                foreach (var part in newAxis.GetComponentsInChildren<ARObjectPartScript>(true))
+                {
+                    if (part.GetARGeneralObjectPart() != E_ARObjectGeneralParts.PoolSpecificPart)
+                        continue;
+
+                    if (part.GetARObjectPartData()._ARObjectPartType != E_ARObjectParts.FabricCover)
+                        continue;
+
+                    if (part.TryGetComponent<Renderer>(out var renderer))
+                        renderer.sharedMaterial = selectedMaterial;
+                }
+            }
+
         }
     }
 
