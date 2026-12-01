@@ -2378,11 +2378,11 @@ public class ARObjectManager : MonoBehaviour
                 case E_ModelType.BAC_SlattedAcoeCladding: pool.transform.localPosition = new Vector3(0f, 0f, 0f); break;
                 case E_ModelType.BAC_SlattedDavos: pool.transform.localPosition = new Vector3(0f, 0f, 0f); break;
                 
-                case E_ModelType.BAC_IsolaRollfix: pool.transform.localPosition = new Vector3(0f, 0f, 0f); break;
-                case E_ModelType.BAC_IsolaAcoe: pool.transform.localPosition = new Vector3(0f, 0f, 0f); break;
-                case E_ModelType.BAC_IsolaAcoeCladding: pool.transform.localPosition = new Vector3(0f, 0f, 0f); break;
-                case E_ModelType.BAC_IsolaRonda: pool.transform.localPosition = new Vector3(0f, 0f, 0f); break;
-                case E_ModelType.BAC_IsolaRondalino: pool.transform.localPosition = new Vector3(0f, 0f, 0f); break;
+                case E_ModelType.BAC_IsolaRollfix: pool.transform.localPosition = new Vector3(0f, 0f, -0.033f); break;
+                case E_ModelType.BAC_IsolaAcoe: pool.transform.localPosition = new Vector3(0f, 0f, -0.033f); break;
+                case E_ModelType.BAC_IsolaAcoeCladding: pool.transform.localPosition = new Vector3(0f, 0f, -0.033f); break;
+                case E_ModelType.BAC_IsolaRonda: pool.transform.localPosition = new Vector3(0f, 0f, -0.033f); break;
+                case E_ModelType.BAC_IsolaRondalino: pool.transform.localPosition = new Vector3(0f, 0f, -0.033f); break;
                 
                 case E_ModelType.BAC_CladdingAcoe: pool.transform.localPosition = new Vector3(0f, 0f, 0f); break;
                 case E_ModelType.BAC_CladdingQuadro: pool.transform.localPosition = new Vector3(0f, 0f, 0f); break;

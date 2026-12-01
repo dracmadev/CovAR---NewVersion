@@ -162,10 +162,10 @@ Material:
     - _Cutoff: 0.5
     - _Depth: 5.01
     - _DepthExp: 1
-    - _DepthHorizontal: 0.24
+    - _DepthHorizontal: 0.99
     - _DepthMode: 0
     - _DepthTexture: 1
-    - _DepthVertical: 4.91
+    - _DepthVertical: 5.39
     - _DisableDepthTexture: 0
     - _DistanceFoamTiling: 0.2
     - _DistanceNormalsOn: 0
@@ -316,7 +316,7 @@ Material:
     - _ZClip: 1
     - _ZWrite: 0
     m_Colors:
-    - _BaseColor: {r: 0, g: 0.62604564, b: 0.6289307, a: 0.69411767}
+    - _BaseColor: {r: 0.047058824, g: 0.105882354, b: 0.47058824, a: 0.7490196}
     - _Color: {r: 0.5, g: 0.5, b: 0.5, a: 1}
     - _DepthMapBounds: {r: -402.3, g: -459.43, b: 0.0012693577, a: 0}
     - _Direction: {r: 0.5, g: 0.5, b: 0, a: 0}
@@ -330,7 +330,7 @@ Material:
     - _IntersectionColor: {r: 1, g: 1, b: 1, a: 1}
     - _NormalTiling: {r: 1, g: 1, b: 0, a: 0}
     - _RimColor: {r: 1, g: 1, b: 1, a: 1}
-    - _ShallowColor: {r: 0.70440245, g: 0.70440245, b: 0.70440245, a: 0.7490196}
+    - _ShallowColor: {r: 0.27042544, g: 0.46386075, b: 0.5566038, a: 0.7490196}
     - _SpecColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
     - _WaterColor: {r: 0.21176466, g: 0.6745098, b: 1, a: 1}
     - _WaterShallowColor: {r: 0, g: 0.9394503, b: 1, a: 1}

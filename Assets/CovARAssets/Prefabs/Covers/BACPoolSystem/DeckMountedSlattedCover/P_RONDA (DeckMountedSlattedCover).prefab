@@ -604,7 +604,7 @@ PrefabInstance:
         type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 8532fbe2d9aa29e42b5da2be0f84e443, type: 2}
+      objectReference: {fileID: 2100000, guid: 8ae03251c641c87429fd6554406163dd, type: 2}
     - target: {fileID: 919132149155446097, guid: 2c6e87f8363c92b49b3e195f10149152,
         type: 3}
       propertyPath: m_Name
@@ -995,7 +995,18 @@ PrefabInstance:
         type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 8532fbe2d9aa29e42b5da2be0f84e443, type: 2}
+      objectReference: {fileID: 2100000, guid: b66ec5b08a5b57542a4aa90b79fad2be, type: 2}
+    - target: {fileID: -7373129658896249112, guid: 19a9b5b545f3e4842a488ecdbcb5fdb0,
+        type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 3782533700829826363, guid: f1277319df007fb4987482b92981e126,
+        type: 3}
+    - target: {fileID: -7373129658896249112, guid: 19a9b5b545f3e4842a488ecdbcb5fdb0,
+        type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c0c7ef2b53fe72c46a0f9a0a0717b1b9, type: 2}
     - target: {fileID: -1696445158578687146, guid: 19a9b5b545f3e4842a488ecdbcb5fdb0,
         type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
@@ -1006,6 +1017,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Fbx_RondaMotor
       objectReference: {fileID: 0}
+    - target: {fileID: 4202117919807601147, guid: 19a9b5b545f3e4842a488ecdbcb5fdb0,
+        type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c0c7ef2b53fe72c46a0f9a0a0717b1b9, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
