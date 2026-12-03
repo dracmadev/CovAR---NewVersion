@@ -2216,6 +2216,12 @@ public class ARObjectManager : MonoBehaviour
             {
                 Material[] matsLama = renderLama.materials;
                 matsLama[0] = currentMatData._Material01; 
+                
+                if(matsLama.Length > 1)
+                {
+                    matsLama[1] = currentMatData._Material02;
+                }
+               
                 renderLama.materials = matsLama; 
             }
         }

@@ -48,7 +48,7 @@ En cas de problème d'accès à l'application, veuillez contacter infomarketing@
 If you have any problems accessing the application, please contact infomarketing@fluidra.com"
 Login.Panel.CambiarDispositivo.Title,Cambiar de dispositivo,Dispositif de commutation,Switch device
 Login.Panel.CambiarDispositivo.Texto,Migrar la licencia liberará este usuario del anterior dispositivo y lo vinculará al actual. La migración debe realizarse solo en el caso que quiera vincular esta licencia de uso a otro dispositivo.,La migration de la licence libérera cet utilisateur de l'appareil précédent et l'associera à l'appareil actuel. La migration ne doit être effectuée que si vous souhaitez associer cette licence à un autre appareil.,Migrating the license will release this user from the previous device and link it to the current one. Migration should only be performed if you want to link this license to another device.
-Login.Panel.CambiarDispositivo.Cambiado,La aplicación se ha vinculado a este dispositivo correctamente,L'application a été associée avec succès à cet appareil.,The app has been successfully linked to this device
+Login.Panel.CambiarDispositivo.Cambiado,La aplicación se ha vinculado a este dispositivo correctamente,L'application s'est connectée avec succès à cet appareil.,The app has successfully linked to this device
 Login.Input.ClaveActual,clave actual...,clé actuelle...,current key...
 Login.Input.NuevaClave,nueva clave...,nouvelle clé...,new key...
 Login.Input.RepetirNuevaClave,repetir nueva clave...,Répétez la nouvelle touche...,Repeat new key...
@@ -115,7 +115,7 @@ La plateforme s'enroule entièrement dans un compartiment sous-marin recouvert d
 The platform rolls up completely inside an underwater compartment covered by a submerged conduit plate. This cover is suitable for pools under renovation or construction."
 Main.VoletTypeWindow.HelpPanel.RollersText,"Los rodillos para piscinas elevadas permiten una perfecta conservación de la cubierta.
 
-Los rodillos para piscinas elevadas facilitan el manejo del cobertor de verano. Una vez recogido, es sencillo trasladarlo al lugar donde se almacena, dejando libre la zona de baño. Disponen de un dispositivo de frenado para bloquear el cilindro y son muy resistentes.","Les enrouleurs pour piscines hors-sol assurent une protection optimale de la couverture.
+Los rodillos para piscinas elevadas facilitan el manejo del cobertor de verano. Una vez recogido, es sencillo trasladarlo al lugar donde se almacena, dejando libre la zona de baño. Disponen de un dispositivo de frenado para bloquear el cilindro y son muy resistentes.","Les enrouleurs pour piscines hors-sol assurent une parfaite préservation de la couverture.
 
 Ces enrouleurs facilitent la manipulation de la couverture d'été. Une fois rétractée, il est simple de la ranger, libérant ainsi l'espace de baignade. Ils sont équipés d'un système de freinage pour bloquer le cylindre et sont très résistants.","Rollers for above-ground pools ensure the cover is perfectly preserved.
 
@@ -123,7 +123,7 @@ These rollers make handling the summer cover easier. Once retracted, it's simple
 Main.PoseWindow.GuidanceText,Posiciona la persiana.  Pulsa el candado cuando hayas finalizado.,Positionnez le volet. Appuyez sur le verrou une fois terminé.,Position the blind. Press the lock when you're finished.
 Main.PoseWindow.HelpPanel.TranslationText,Utilice un dedo para mover el volet.,Utilisez un doigt pour déplacer la volée.,Use one finger to move the volley.
 Main.PoseWindow.HelpPanel.RotationText,Utilice el control deslizante en la pantalla para girar el volet.,Utilisez le curseur à l'écran pour faire pivoter le volet.,Use the slider on the screen to rotate the volet.
-Main.Volet.GuidanceText,Manten pulsado sobre un botón para conocer que hace.,Appuyez longuement sur un bouton pour découvrir sa fonction.,Press and hold a button to find out what it does.
+Main.Volet.GuidanceText,Manten pulsado sobre un botón para conocer que hace.,Maintenez le bouton enfoncé pour découvrir sa fonction.,Press and hold a button to find out what it does.
 DebugText.PasswordRecovery.UsuarioNoExiste,Este usuario no existe en nuestra base de datos.,Cet utilisateur n'existe pas dans notre base de données.,This user does not exist in our database.
 DebugText.PasswordRecovery.Error,La conexión ha fallado.,La connexion a échoué.,The connection has failed.
 DebugText.ChangePassword.Error,La conexión ha fallado.,La connexion a échoué.,The connection has failed.
@@ -185,7 +185,7 @@ Appuyez sur OK pour commencer le tutoriel.","Welcome to the CovAR tutorial.
 We'll guide you step-by-step through how the application works.
 
 Press OK to begin the tutorial."
-Tutorial.Texto.ARMark,"Apunta hacia el suelo hasta que aparezca una marca, a continuación, púlsala.","Orientez-le vers le sol jusqu'à ce qu'une marque apparaisse, puis appuyez.","Point it towards the ground until a mark appears, then press it."
+Tutorial.Texto.ARMark,"Apunta hacia el suelo hasta que aparezca una marca, a continuación, púlsala.","Pointez-le vers le sol jusqu'à ce qu'une marque apparaisse, puis appuyez dessus.","Point it towards the ground until a mark appears, then tap it."
 Tutorial.Texto.ExplicacionMenus1,"Como puedes ver en la imagen, dispones de dos menús para configurar tus persianas.","Comme vous pouvez le voir sur l'image, vous disposez de deux menus pour configurer vos volets","As you can see in the image, you have two menus to configure your blinds."
 Tutorial.Texto.ExplicacionMenus2,"En la izquierda, tenemos el menú general donde desplazar, configurar las dimensiones de la persiana y acceder al plano técnico.","À gauche, vous trouverez le menu général qui vous permet de faire défiler les options, de configurer les dimensions du volet et d'accéder au dessin technique.","On the left, we have the general menu where you can scroll, configure the dimensions of the blind and access the technical drawing."
 Tutorial.Texto.ExplicacionMenus3,"Por último, a la derecha, tenemos el menú de diseño, donde podemos personalizar la persiana a nuestro gusto.","Enfin, à droite, se trouve le menu de personnalisation, qui nous permet de personnaliser le volet à notre guise.","Finally, on the right, we have the design menu, where we can customize the blind to our liking."
@@ -400,7 +400,7 @@ Catalog.Material.Green,Verde,Vert,Green
 Catalog.Material.Capuccino,Capuccino,Cappuccino,Cappuccino
 Catalog.Material.Translucent,Translucido,Translucide,Translucent
 Catalog.Material.Solar,Solar,Solaire,Solar
-Catalog.Material.TranslucentCristalClear,Cristal claro translucido,Cristal transparent et translucide,Clear translucent crystal
+Catalog.Material.TranslucentCristalClear,Cristal claro translucido,Cristal clair et translucide,Clear translucent crystal
 Catalog.Material.SolarBlued,Azul solar,Bleu solaire,Solar blue
 Catalog.Material.SolarCristalClear,Cristal claro solar,Cristal solaire transparent,Clear solar crystal
 Catalog.Material.SolarGreen,Verde solar,Vert solaire,Solar green
@@ -422,6 +422,7 @@ Catalog.Lamas.RollmaticPolycarbonate,Rollmatic Polycarbonate,Polycarbonate Rollm
 Catalog.Lamas.RollmaticPolycarbonatePro,Rollmatic Polycarbonate Pro,Rollmatic Polycarbonate Pro,Rollmatic Polycarbonate Pro
 Catalog.Lido.SipoMahagoni,Sipo Mahagoni,Sipo Mahagoni,Sipo Mahagoni
 Catalog.Lido.Frame,Frame,Frame,Frame
+,,,
 Catalog.Colots.Title,Color,Couleur,Color
 Catalog.Lamas.Model.Title,Modelo,Modèle,Model
 Catalog.Lamas.Material.Title,Material,Matériel,Material
@@ -430,7 +431,7 @@ Catalog.Lamas.Material.Title,Material,Matériel,Material
 ,,,
 ,,,
 InGame.PlaneFinderPanel.InfoText,"Apunte hacia el suelo hasta que aparezca una marca, a continuación, púlsela.","Orientez-le vers le sol jusqu'à ce qu'une marque apparaisse, puis appuyez.","Point it towards the ground until a mark appears, then press it."
-InGame.CatalogPanel.InfoText,Seleccione un modelo de persiana y pulse editar,Sélectionnez un modèle de volet,Select a blind model and press edit.
+InGame.CatalogPanel.InfoText,Seleccione un modelo de persiana y pulse editar,Sélectionnez un modèle de volet,Select a blind model and press edit
 InGame.Help.Mode.Movment,Mover modelo,Sélectionnez un modèle de volet,Move model
 InGame.Help.Mode.MovmentDescrip,Permite mover el modelo de cubierta arrastrando el modelo con el dedo.,Il vous permet de déplacer le modèle de couverture en le faisant glisser avec votre doigt.,It allows you to move the cover model by dragging the model with your finger.
 InGame.Help.Mode.Rotation,Rotar modelo,Modèle de rotation,Rotate model
@@ -440,9 +441,9 @@ InGame.Help.Mode.SetModelLenghtDescrip,Permite modificar la anchura del modelo c
 InGame.Help.Mode.SetLamasLenght,Longitud de la persiana,Longueur de l'aveugle,Length of the blind
 InGame.Help.Mode.SetLamasLenghtDescrip,Permite modificar la longitud de la persiana con la barra deslizadora,Elle permet de régler la longueur du store grâce à la barre coulissante.,It allows you to adjust the length of the blind using the sliding bar.
 InGame.Help.Mode.Blueprint,Plano técnico,dessin technique,Technical drawing
-InGame.Help.Mode.BlueprintDescrip,Permite acceder al plano tècnico del modelo seleccionado,Il permet d'accéder au dessin technique du modèle sélectionné.,It allows access to the technical drawing of the selected model.
+InGame.Help.Mode.BlueprintDescrip,Permite acceder al plano tècnico del modelo seleccionado,Il permet d'accéder au dessin technique du modèle sélectionné.,It allows access to the technical drawing of the selected model
 InGame.Help.Mode.Catalogo,Catálogo,Catalogue,Catalog
-InGame.Help.Mode.CatalogDescrip,"Accede al catalogo completo para poder cambiar el modelo, el color, el material de las lamas o su color.","Accédez au catalogue complet pour modifier le modèle, la couleur, le matériau des lattes ou la couleur.","Access the complete catalog to change the model, color, slat material, or color."
+InGame.Help.Mode.CatalogDescrip,"Accede al catalogo completo para poder cambiar el modelo, el color, el material de las lamas o su color.","Consultez le catalogue complet pour modifier le modèle, la couleur, le matériau des lattes ou la couleur.","Access the complete catalog to change the model, color, slat material, or color."
 InGame.RestarPopUp.Title,Reiniciar proyecto,Projet de redémarrage,Restart project
 InGame.RestarPopUp.Descrip,¿Desea reiniciar su proyecto? Al hacerlo eliminará el objeto actual y empezará de zero un nuevo proyecto.,Souhaitez-vous redémarrer votre projet ? Cette action supprimera l’objet actuel et créera un nouveau projet à partir de zéro.,Do you want to restart your project? Doing so will delete the current object and start a new project from scratch.
 InGame.RestarPopUp.Restart,Reiniciar,Redémarrage,Restart 
@@ -501,7 +502,7 @@ FichaTecnica.ProductosAsociados.Tapas.Option4,Por encargo,Sur mesure,Custom made
 FichaTecnica.Anotaciones.Titulo,ANOTACIONES:,REMARQUES :,NOTES:
 FichaTecnica.Anotaciones.Input,Introduce texto...,Saisissez du texte...,Enter text...
 FichaTecnica.Titulo,PLANO TÉCNICO,PLAN TECHNIQUE,TECHNICAL PLAN
-FichaTecnica.DescripPopUp,Complete los datos del cliente para poder generar el plano técnico.,Renseignez les informations client pour générer le dessin technique.,Complete the customer details to generate the technical drawing.
+FichaTecnica.DescripPopUp,Complete los datos del cliente para poder generar el plano técnico.,Complétez les informations client afin de générer le dessin technique.,Complete the customer details in order to generate the technical drawing.
 FichaTecnica.EscribirNombre,Nombre del cliente...,Nom du client...,Customer name...
 FichaTecnica.EscribirCorreo,Correo del cliente...,Courriel du client...,Customer email...
 FichaTecnica.ProductosAsociados.PoolWithRoundCorners,Piscina con esquinas redondas,Piscine aux angles arrondis,Swimming pool with rounded corners
@@ -524,7 +525,7 @@ FichaTecnica.ProductosAsociados.AddWindSafetySet.Option04,Clips BAC deslizantes,
 FichaTecnica.ProductosAsociados.SpecialAncors,Anclajes especiales,Ancres spéciales,Special anchors
 FichaTecnica.ProductosAsociados.SpecialAncors.Option01,Estándar,Standard,Standard
 FichaTecnica.ProductosAsociados.SpecialAncors.Option02,Piquetas de acero retráctiles (tubo largo de 40 cm),Piquets de tente rétractables en acier (tube de 40 cm de long),"Retractable steel pegs  (long, 40 cm tube)"
-FichaTecnica.ProductosAsociados.SpecialAncors.Option03,Tacos para pared (90 mm),chevilles (90 mm),Wall anchors (90 mm)
+FichaTecnica.ProductosAsociados.SpecialAncors.Option03,Tacos para pared (90 mm),chevilles murales (90 mm),Wall anchors (90 mm)
 FichaTecnica.ProductosAsociados.SpecialAncors.Option04,Tacos para pared (160 mm),chevilles (160 mm),Wall anchors (160 mm)
 FichaTecnica.ProductosAsociados.SpecialAncors.Option05,Anclajes para madera (bases de acero inoxidable),Ancrages en bois (bases en acier inoxydable),Wooden anchors (stainless steel bases)
 FichaTecnica.ProductosAsociados.TensionSystem,Sistema de tensado,Système de tension,Tensioning system
@@ -1079,7 +1080,7 @@ Login.LanguageDescrip.Title,"Antes de continuar, indique el país: ","Avant de c
 ,,,
 ,,,
 ,,,
-ScreenshootAndShare.Photo.Title,Fotografía - CovAR,Photographie - CovAR,Photograph - CovAR
+ScreenshootAndShare.Photo.Title,Fotografía - CovAR,Photo - CovAR,Photograph - CovAR
 ScreenshootAndShare.Photo.Descrip,Esta fotografía sacada con la aplicación  de CovAR.,Cette photographie a été prise à l'aide de l'application CovAR.,This photograph was taken using the CovAR application.
 ScreenshootAndShare.Blueprint.Title,Plano técnico,dessin technique,Technical drawing
 ScreenshootAndShare.Blueprint.Descrip,Este plano técnico ha sido generado con la aplicación  de CovAR.,Ce dessin technique a été généré à l'aide de l'application CovAR.,This technical drawing was generated using the CovAR application.
@@ -1096,21 +1097,21 @@ Tutorial.Info1.Descrip,"Para colocar la cubierta en el espacio, apunte al suelo 
 Tutorial.Info2.Title,Interfaz de CovAR,Interface CovAR,CovAR Interface
 Tutorial.Info2.Descrip,"La interfaz de CovAR se divide en dos columnas, cada una con distintas opciones de uso.","L'interface de CovAR est divisée en deux colonnes, chacune offrant des options d'utilisation différentes.","The CovAR interface is divided into two columns, each with different usage options."
 Tutorial.Info3.Title,Columna izquierda,Colonne de gauche,Left column
-Tutorial.Info3.Descrip,"Permite manipular la cubierta: moverla, rotarla, modificar su longitud, desplegar la persiana y abrir el plano técnico.","Il permet de manipuler la couverture : la déplacer, la faire pivoter, modifier sa longueur, déployer le store et ouvrir le plan technique.","It allows you to manipulate the cover: move it, rotate it, modify its length, deploy the blind and open the technical plan."
+Tutorial.Info3.Descrip,"Permite manipular la cubierta: rotarla, modificar su longitud, desplegar la persiana y abrir el plano técnico.","Il permet de manipuler la couverture : la faire pivoter, modifier sa longueur, déployer le store et ouvrir le plan technique.","It allows you to manipulate the cover: rotate it, modify its length, deploy the blind and open the technical plan."
 Tutorial.Info4.Title,Columna derecha,Colonne de droite,Right column
-Tutorial.Info4.Descrip,"Permite abrir el catálogo, acceder a la cámara y crear una piscina de ejemplo.","Il vous permet d'ouvrir le catalogue, d'accéder à la caméra et de créer un échantillon.","It allows you to open the catalog, access the camera, and create a sample pool."
-Tutorial.Info5.Title,Mover modelo,Modèle de déplacement,Move model
-Tutorial.Info5.Descrip,Pulse el botón de movimiento y desplace con el dedo el modelo de cubierta por la pantalla de su dispositivo.,Appuyez sur le bouton de déplacement et faites glisser le modèle de couverture sur l'écran de votre appareil avec votre doigt.,Press the move button and drag the cover template across your device's screen with your finger.
-Tutorial.Info6.Title,Rotar objeto,Faire pivoter l'objet,Rotate object
-Tutorial.Info6.Descrip,"Pulse el botón de rotación y desplace el dedo por la barra inferior para girar el modelo. Para un ajuste más preciso, use los botones “+” y “-”.","Appuyez sur le bouton de rotation et faites glisser votre doigt le long de la barre inférieure pour faire pivoter le modèle. Pour un réglage plus précis, utilisez les boutons « + » et « - ».","Press the rotation button and slide your finger along the bottom bar to rotate the model. For more precise adjustment, use the “+” and “-” buttons."
+Tutorial.Info4.Descrip,"Permite abrir el catálogo, acceder a la cámara y crear una piscina de ejemplo.","Il vous permet d'ouvrir le catalogue, d'accéder à l'appareil photo et de créer un échantillon.","It allows you to open the catalog, access the camera, and create a sample pool."
+Tutorial.Info5.Title,Movimiento libre,Liberté de mouvement,Free movement
+Tutorial.Info5.Descrip,Puede mover o rotar el objeto libremente con los los dedos siempre que quiera. ,"Vous pouvez déplacer ou faire pivoter l'objet librement avec vos doigts, quand vous le souhaitez.",You can move or rotate the object freely with your fingers whenever you want.
+Tutorial.Info6.Title,Rotar objeto ,Faire pivoter l'objet,Rotate object
+Tutorial.Info6.Descrip,Pulse el botón de rotación y desplace el dedo por la barra inferior o use los botones “+” y “-” para un ajuste más preciso.,Appuyez sur le bouton de rotation et faites glisser votre doigt le long de la barre inférieure ou utilisez les boutons « + » et « - » pour un réglage plus précis.,Press the rotation button and slide your finger along the bottom bar or use the “+” and “-” buttons for more precise adjustment.
 Tutorial.Info7.Title,Longitud de la cubierta,Longueur de couverture,Cover length
 Tutorial.Info7.Descrip,"Use el botón de longitud y utilice la barra inferior para modificar el tamaño de la cubierta. Para un ajuste más preciso, use los botones “+” y “-”.","Utilisez le bouton de longueur et la barre inférieure pour ajuster la taille de la couverture. Pour un réglage plus précis, utilisez les boutons « + » et « - ».","Use the length button and the bottom bar to adjust the cover size. For more precise adjustment, use the ""+"" and ""-"" buttons."
 Tutorial.Info8.Title,Desplegar persiana,Étendre l'aveuglement,Extend blind
 Tutorial.Info8.Descrip,"Pulse el botón de despliegue de la persiana y modifique su longitud con la barra inferior. Para un ajuste más preciso, use los botones “+” y “-”.","Appuyez sur le déclencheur et ajustez la longueur du déclenchement à l'aide de la barre inférieure. Pour un réglage plus précis, utilisez les boutons « + » et « - ».","Press the shutter release button and adjust its length using the bottom bar. For more precise adjustment, use the “+” and “-” buttons."
 Tutorial.Info9.Title,Catálogo,Catalogue,Catalog
 Tutorial.Info9.Descrip,"Desde el catálogo puede seleccionar modelos de cubierta, cambiar colores de soportes o revestimientos y escoger distintos modelos de lamas. Pulse el botón del catálogo.","Dans le catalogue, vous pouvez sélectionner des modèles de toiture, modifier les couleurs des supports ou du bardage et choisir différents modèles de lames. Cliquez sur le bouton Catalogue.","From the catalog, you can select roofing models, change the colors of supports or cladding, and choose different slat models. Click the catalog button."
-Tutorial.Info10.Descrip,"En la parte superior del catalogo, encontrará el selector de productos. Puede escoger entre cubiertas exteriores, cubiertas sumergidas, modelos con revestimiento o edición de lamas. Seleccione la opcion de ""Persiana sumergida"".","En haut du catalogue, vous trouverez le sélecteur de produits. Vous pouvez choisir parmi les couvertures extérieures, les couvertures immergées, les modèles de bardage ou les options à lames. Sélectionnez l'option « Couverture immergée ».","At the top of the catalog, you'll find the product selector. You can choose from exterior covers, submerged covers, cladding models, or slat options. Select the ""Submerged Cover"" option."
-Tutorial.Info11.Descrip,"En este apartado se puede visualizar y seleccionar los diferentes modelos asociados a cada producto.  Seleccione el modelo ""Sveltea""  en ""Persiana exterior"".","Dans cette section, vous pouvez consulter et sélectionner les différents modèles associés à chaque produit. Sélectionnez le modèle « Sveltea » sous « Stores extérieurs ».","In this section, you can view and select the different models associated with each product. Select the ""Sveltea"" model under ""Exterior Blinds""."
+Tutorial.Info10.Descrip,"En la parte superior del catalogo, encontrará el selector de productos. Puede escoger entre cubiertas exteriores, cubiertas sumergidas, modelos con revestimiento o edición de lamas. Seleccione la opcion de ""Bancos y rebestimientos"".","En haut du catalogue, vous trouverez le sélecteur de produits. Vous pouvez choisir parmi les terrasses extérieures, les terrasses enterrées, les bardages ou les options à claire-voie. Sélectionnez l'option « Terrasses et bardages ».","At the top of the catalog, you'll find the product selector. You can choose from exterior decking, submerged decking, cladding models, or slatted options. Select the ""Decking and Cladding"" option."
+Tutorial.Info11.Descrip,En este apartado se puede visualizar y seleccionar los diferentes modelos asociados a cada producto.  Seleccione otro diferente.,"Dans cette section, vous pouvez consulter et sélectionner les différents modèles associés à chaque produit. Veuillez en sélectionner un autre.",In this section you can view and select the different models associated with each product. Please select a different one.
 Tutorial.Info12.Descrip,"Por último, puede cambiar el material o color de los soportes, revestimientos o lamas. Cambie el color actual por uno diferente.","Enfin, vous pouvez modifier le matériau ou la couleur des supports, des revêtements ou des lattes. Changez la couleur actuelle.","Finally, you can change the material or color of the supports, coverings, or slats. Change the current color to a different one."
 Tutorial.Info13.Title,Crear piscina,Créer une piscine,Create a swimming pool
 Tutorial.Info13.Descrip,Pulse el botón de piscina para crear una piscina de ejemplo. Pulse de nuevo el botón para ocultarla. Atención: esta opción puede alterar las medidas presentes del modelo ya definido.,Cliquez sur le bouton « Piscine » pour créer une piscine d’exemple. Cliquez à nouveau pour la masquer. Remarque : cette option peut modifier les dimensions existantes du modèle défini.,Click the pool button to create a sample pool. Click the button again to hide it. Note: This option may alter the existing dimensions of the defined model.

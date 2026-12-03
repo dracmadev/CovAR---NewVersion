@@ -326,7 +326,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   splineContainer: {fileID: 5093468924628617126}
-  lamaPrefab: {fileID: 3582606339723511777, guid: 110872d682eafdb408e748b4cbd6c490,
+  lamaPrefab: {fileID: 1687150204388616041, guid: 661455aa873b81d4dbf0b7314c7b0a95,
     type: 3}
   _sliderValue: 0
   _lamasSize: 0.06

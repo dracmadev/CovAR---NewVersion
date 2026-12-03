@@ -30,7 +30,7 @@ public class TutorialStepManager : MonoBehaviour
     [SerializeField] private GameObject _MaterialRadialFeedback;
     
     [Header("InGame UI components:")]
-    [SerializeField] private GameObject _MoveObjButton;
+    //[SerializeField] private GameObject _MoveObjButton;
     [SerializeField] private GameObject _RotateObjButton;
     [SerializeField] private GameObject _SetObjLenghtButton;
     [SerializeField] private GameObject _SetLamasLenghtButton;
@@ -494,6 +494,7 @@ public class TutorialStepManager : MonoBehaviour
                 SetButtonsState("All", false);
                 SetButtonsState("RestartButton", true);
                 break;
+            case E_TutorialActions.OnFreeMovement: SetButtonsState("All", false); break;
         }
     }
 
@@ -676,8 +677,8 @@ public class TutorialStepManager : MonoBehaviour
     {
        switch(button)
        { 
-            case "MoveObjButton": _MoveObjButton.GetComponent<UIBehaviourComponent>().InitNotAviableFeatureBehaviour(state);
-                _MoveObjButton.GetComponent<UIBehaviourComponent>().SetStateOfOnClickAnim(state); break;
+            // case "MoveObjButton": _MoveObjButton.GetComponent<UIBehaviourComponent>().InitNotAviableFeatureBehaviour(state);
+            //    _MoveObjButton.GetComponent<UIBehaviourComponent>().SetStateOfOnClickAnim(state); break;
             case "RotateObjButton": _RotateObjButton.GetComponent<UIBehaviourComponent>().InitNotAviableFeatureBehaviour(state);
                 _RotateObjButton.GetComponent<UIBehaviourComponent>().SetStateOfOnClickAnim(state); break;
             case "SetObjLenghtButton": _SetObjLenghtButton.GetComponent<UIBehaviourComponent>().InitNotAviableFeatureBehaviour(state);
@@ -695,7 +696,7 @@ public class TutorialStepManager : MonoBehaviour
             case "HideRightButtons": _HideRightButtons.GetComponent<UIBehaviourComponent>().InitNotAviableFeatureBehaviour(state); break;
             case "SettingsButton": _SettingsButton.GetComponent<UIBehaviourComponent>().InitNotAviableFeatureBehaviour(state); break;
             case "RestartButton":_RestartButton.GetComponent<UIBehaviourComponent>().InitNotAviableFeatureBehaviour(state); break;
-            case "All": _MoveObjButton.GetComponent<UIBehaviourComponent>().InitNotAviableFeatureBehaviour(state);
+            case "All": //_MoveObjButton.GetComponent<UIBehaviourComponent>().InitNotAviableFeatureBehaviour(state);
                 _RotateObjButton.GetComponent<UIBehaviourComponent>().InitNotAviableFeatureBehaviour(state);
                 _SetObjLenghtButton.GetComponent<UIBehaviourComponent>().InitNotAviableFeatureBehaviour(state);
                 _SetLamasLenghtButton.GetComponent<UIBehaviourComponent>().InitNotAviableFeatureBehaviour(state);
@@ -708,7 +709,7 @@ public class TutorialStepManager : MonoBehaviour
                 _SettingsButton.GetComponent<UIBehaviourComponent>().InitNotAviableFeatureBehaviour(state);
                 _RestartButton.GetComponent<UIBehaviourComponent>().InitNotAviableFeatureBehaviour(state);
 
-                _MoveObjButton.GetComponent<UIBehaviourComponent>().SetStateOfOnClickAnim(false);
+               // _MoveObjButton.GetComponent<UIBehaviourComponent>().SetStateOfOnClickAnim(false);
                 _RotateObjButton.GetComponent<UIBehaviourComponent>().SetStateOfOnClickAnim(false);
                 _SetObjLenghtButton.GetComponent<UIBehaviourComponent>().SetStateOfOnClickAnim(false);
                 _SetLamasLenghtButton.GetComponent<UIBehaviourComponent>().SetStateOfOnClickAnim(false);

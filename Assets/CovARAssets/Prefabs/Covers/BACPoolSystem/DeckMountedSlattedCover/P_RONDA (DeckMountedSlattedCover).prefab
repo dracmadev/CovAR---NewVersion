@@ -434,7 +434,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   splineContainer: {fileID: 6942394160911086347}
-  lamaPrefab: {fileID: 3582606339723511777, guid: 110872d682eafdb408e748b4cbd6c490,
+  lamaPrefab: {fileID: 1687150204388616041, guid: 661455aa873b81d4dbf0b7314c7b0a95,
     type: 3}
   _sliderValue: 0
   _lamasSize: 0.06
@@ -1118,7 +1118,7 @@ PrefabInstance:
         type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: b66ec5b08a5b57542a4aa90b79fad2be, type: 2}
+      objectReference: {fileID: 2100000, guid: 7ff401ccce639194ba3ecb37e651ce5a, type: 2}
     - target: {fileID: -7373129658896249112, guid: 19a9b5b545f3e4842a488ecdbcb5fdb0,
         type: 3}
       propertyPath: 'm_Materials.Array.data[0]'

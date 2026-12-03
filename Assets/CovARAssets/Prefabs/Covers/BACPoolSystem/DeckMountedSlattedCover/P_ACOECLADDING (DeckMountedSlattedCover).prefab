@@ -434,7 +434,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   splineContainer: {fileID: 7498738444624683440}
-  lamaPrefab: {fileID: 3582606339723511777, guid: 110872d682eafdb408e748b4cbd6c490,
+  lamaPrefab: {fileID: 1687150204388616041, guid: 661455aa873b81d4dbf0b7314c7b0a95,
     type: 3}
   _sliderValue: 0
   _lamasSize: 0.06
@@ -583,10 +583,10 @@ Transform:
   - {fileID: 6089614374063827876}
   - {fileID: 7972833685220746998}
   - {fileID: 3933406683152331779}
+  - {fileID: 5994362766022386156}
+  - {fileID: 894319153356793002}
   - {fileID: 5249242379350869108}
   - {fileID: 8405191769790336494}
-  - {fileID: 894319153356793002}
-  - {fileID: 5994362766022386156}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &7648823103028033210

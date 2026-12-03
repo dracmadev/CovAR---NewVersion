@@ -20,4 +20,5 @@ public enum E_TutorialActions
     OnBlueprint = 15,   
     OnEndTutorial = 16,
     OnShowRestartProject = 17,
+    OnFreeMovement = 18,
 }
