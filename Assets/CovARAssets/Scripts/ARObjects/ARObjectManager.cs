@@ -2251,7 +2251,19 @@ public class ARObjectManager : MonoBehaviour
                 renderFabricCover.materials = matsAxis;
             }
         }
-       
+
+        List<GameObject> fabricCoverSafetyMarks = arScript.GetARObjectSpecificPartListBasedOnType(E_ARObjectParts.SafetyMark);
+
+        foreach (GameObject safetyMarkObj in fabricCoverSafetyMarks)
+        {
+            if (safetyMarkObj != null && safetyMarkObj.TryGetComponent(out Renderer renderSafetyMark))
+            {
+                Material[] matsAxis = renderSafetyMark.materials;
+                matsAxis[0] = currentMatData._Material02;
+                renderSafetyMark.materials = matsAxis;
+            }
+        }
+
 
     }
 

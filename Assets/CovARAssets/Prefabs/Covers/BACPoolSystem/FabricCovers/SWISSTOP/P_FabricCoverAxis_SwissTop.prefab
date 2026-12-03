@@ -70,9 +70,24 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -198491122545312182, guid: 3641128947581cf489e9fabb3fff94d0,
         type: 3}
+      propertyPath: m_AABB.m_Extent.x
+      value: 1000
+      objectReference: {fileID: 0}
+    - target: {fileID: -198491122545312182, guid: 3641128947581cf489e9fabb3fff94d0,
+        type: 3}
+      propertyPath: m_AABB.m_Extent.y
+      value: 1000
+      objectReference: {fileID: 0}
+    - target: {fileID: -198491122545312182, guid: 3641128947581cf489e9fabb3fff94d0,
+        type: 3}
+      propertyPath: m_AABB.m_Extent.z
+      value: 1000
+      objectReference: {fileID: 0}
+    - target: {fileID: -198491122545312182, guid: 3641128947581cf489e9fabb3fff94d0,
+        type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 25544a2c926b216478c48fd08e0d675a, type: 2}
+      objectReference: {fileID: 2100000, guid: 86b3955c3705b5e4fa16cf1be343647f, type: 2}
     - target: {fileID: 919132149155446097, guid: 3641128947581cf489e9fabb3fff94d0,
         type: 3}
       propertyPath: m_Name
@@ -101,7 +116,12 @@ PrefabInstance:
     - target: {fileID: 3673008111130333381, guid: 3641128947581cf489e9fabb3fff94d0,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: 100
+      value: 93
+      objectReference: {fileID: 0}
+    - target: {fileID: 9136762159454661072, guid: 3641128947581cf489e9fabb3fff94d0,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 7
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -209,7 +229,7 @@ MonoBehaviour:
     _BoneSide: 2
     _BoneDirection: 1
     _BoneSecondDirection: 0
-    bDontRespectAbsolutDistance: 0
+    bDontRespectAbsolutDistance: 1
     bDivideBy100: 0
     bSizeBySteps: 0
     _StepsArray: []
@@ -247,7 +267,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8231251704271527859}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fb57cee01f9896e4686920886dc2d9cc, type: 3}
   m_Name: 

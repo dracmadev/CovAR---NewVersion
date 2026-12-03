@@ -949,8 +949,7 @@ public class ARObjectScript : MonoBehaviour
                 {
                     if (axisBone != null)
                     {
-                        Vector3 bonePos = axisBone.transform.localPosition;
-                        axisBone.transform.localPosition = new Vector3(currentSliderValue * 100f, bonePos.y, bonePos.z);
+                        SetFabricAxisBoneWidth(axisBone, currentSliderValue);
                     }
                 }
             }
@@ -970,6 +969,9 @@ public class ARObjectScript : MonoBehaviour
         {
            CreateFabricCoverStartSecuritySystems();
         }
+
+        
+
 
         RefreshSpecificPartsColliders();
     }
@@ -1810,11 +1812,18 @@ public class ARObjectScript : MonoBehaviour
             {
                 if (boneObj == null) continue;
 
+                /*
                 _rightBonesFromAxisCoversList.Add(boneObj);
 
                 Vector3 bonePos = boneObj.transform.localPosition;
 
                 boneObj.transform.localPosition = new Vector3( currentWidth * 100f, bonePos.y, bonePos.z);
+                */
+
+                _rightBonesFromAxisCoversList.Add(boneObj);
+                _initialBoneXPositions[boneObj] = boneObj.transform.localPosition.x;
+
+                SetFabricAxisBoneWidth(boneObj, currentWidth);
             }
 
             Material selectedMaterial = _ARObjectManager.GetCurrentSelectedUnityMaterial();
@@ -2042,10 +2051,26 @@ public class ARObjectScript : MonoBehaviour
 
         if (_rightBonesFromAxisCoversList != null)
         {
+            foreach (GameObject boneObj in _rightBonesFromAxisCoversList)
+            {
+                _initialBoneXPositions.Remove(boneObj);
+            }
+
             _rightBonesFromAxisCoversList.Clear();
         }
     }
+    private void SetFabricAxisBoneWidth(GameObject boneObj, float width)
+    {
+        var boneData = boneObj.GetComponent<ARObjectPartScript>().GetBoneData();
+        float unitsPerMeter = boneData.bDivideBy100 ? 1f : 100f;
+        Vector3 position = boneObj.transform.localPosition;
 
+        position.x = boneData.bDontRespectAbsolutDistance
+            ? _initialBoneXPositions[boneObj] + (width - 1f) * unitsPerMeter
+            : width * unitsPerMeter;
+
+        boneObj.transform.localPosition = position;
+    }
 
     //////////////////////////////////////////////// FABRIC SECURITY SYSTEM START ////////////////////////////////////////////////
 

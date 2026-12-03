@@ -23,5 +23,6 @@ public enum E_ARObjectParts
     Mask = 18,
     CladdingMovingByAveragePosition = 19,
     FrameStructure = 20,
+    SafetyMark = 21,
 
 }
