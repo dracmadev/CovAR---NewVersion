@@ -437,7 +437,7 @@ MonoBehaviour:
   lamaPrefab: {fileID: 1687150204388616041, guid: 661455aa873b81d4dbf0b7314c7b0a95,
     type: 3}
   _sliderValue: 0
-  _lamasSize: 0.06
+  _lamasSize: 0.067
   _currentMaxDistance: 15
   _initKnotIndex: 9
   _endtKnotIndex: 11
@@ -821,7 +821,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _ARObjectGeneralPart: 1
   _ARObjectPartData:
-    _ARObjectPartType: 4
+    _ARObjectPartType: 10
     _ARObjectPartReference: {fileID: 0}
     _StepsArray: []
     _NegativeOffsetToSlider: 0

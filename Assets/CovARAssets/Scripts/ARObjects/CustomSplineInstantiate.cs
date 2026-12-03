@@ -83,10 +83,96 @@ public class CustomSplineInstantiate : MonoBehaviour
         return distance;
     }
     ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-    
+
 
     ///////////////////////////////////////////////////////////////// BEHAVIOUR //////////////////////////////////////////////////////////////////////
+    public void UpdateBlind()
+    {
+        if (_isAnimatingInitial) return;
+        if (splineContainer == null || splineContainer.Spline == null || _LamasArray == null) return;
 
+        var spline = splineContainer.Spline;
+        float totalSplineLength = splineContainer.CalculateLength();
+        if (totalSplineLength <= 0f) return;
+
+        float initPos = GetDistanceToKnot(_initKnotIndex);
+        float maxPosSpline = GetDistanceToKnot(_endtKnotIndex);
+
+        float usefulLength = maxPosSpline - initPos;
+        float currentUsefulLength = Mathf.Min(_currentMaxDistance, usefulLength);
+        float fullSplineDistance = initPos + _sliderValue * currentUsefulLength;
+
+        int currentNumActiveLamas = Mathf.CeilToInt(fullSplineDistance / _lamasSize);
+        currentNumActiveLamas = Mathf.Clamp(currentNumActiveLamas, 0, _MAXLamas);
+
+        const int straightStartKnot = 10;
+        const int straightEndKnot = 11;
+
+        Vector3 straightStart = Vector3.zero;
+        Vector3 straightDirection = Vector3.zero;
+        float straightStartDistance = 0f;
+        float straightLength = 0f;
+
+        if (spline.Count > straightEndKnot)
+        {
+            Transform splineTransform = splineContainer.transform;
+            straightStart = splineTransform.TransformPoint((Vector3)spline[straightStartKnot].Position);
+            Vector3 straightEnd = splineTransform.TransformPoint((Vector3)spline[straightEndKnot].Position);
+
+            Vector3 straightOffset = straightEnd - straightStart;
+            straightLength = straightOffset.magnitude;
+            straightDirection = straightOffset.normalized;
+
+            float worldScale = totalSplineLength / spline.GetLength();
+            straightStartDistance = GetDistanceToKnot(straightStartKnot) * worldScale;
+        }
+
+        for (int i = 0; i < _MAXLamas; i++)
+        {
+            GameObject lama = _LamasArray[i];
+
+            if (i >= currentNumActiveLamas)
+            {
+                lama.SetActive(false);
+                continue;
+            }
+
+            lama.SetActive(true);
+
+            float lamasPosition = Mathf.Max(0f, fullSplineDistance - i * _lamasSize);
+            float t = Mathf.Clamp01(lamasPosition / totalSplineLength);
+
+            float distanceOnStraight = lamasPosition - straightStartDistance;
+
+            // Al tram recte, col·loquem la lama directament a la distància demanada.
+            if (straightLength > 0f && distanceOnStraight >= 0f && distanceOnStraight <= straightLength)
+            {
+                lama.transform.position = straightStart + straightDirection * distanceOnStraight;
+            }
+            else
+            {
+                lama.transform.position = splineContainer.EvaluatePosition(t);
+            }
+
+            Vector3 direction = splineContainer.EvaluateTangent(t);
+            Vector3 up = splineContainer.EvaluateUpVector(t);
+
+            if (direction.sqrMagnitude > 0.0001f)
+            {
+                lama.transform.rotation = Quaternion.LookRotation(direction, up);
+            }
+            else
+            {
+                Vector3 fallbackDirection = splineContainer.EvaluateTangent(Mathf.Clamp01(t + 0.01f));
+
+                if (fallbackDirection.sqrMagnitude > 0.0001f)
+                    lama.transform.rotation = Quaternion.LookRotation(fallbackDirection, up);
+                else
+                    lama.transform.rotation = Quaternion.identity;
+            }
+        }
+    }
+    /*
     public void UpdateBlind()
     {
         if (_isAnimatingInitial) return;
@@ -147,7 +233,7 @@ public class CustomSplineInstantiate : MonoBehaviour
         }
     }
 
-    
+    */
     public void PlayInitialOpenAnimation()
     {
         InitializeSlatPool();

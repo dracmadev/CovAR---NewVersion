@@ -2202,7 +2202,16 @@ public class ARObjectManager : MonoBehaviour
             if (lamaAxisObj != null && lamaAxisObj.TryGetComponent(out Renderer renderLamasCoverAxis))
             {
                 Material[] matsAxis = renderLamasCoverAxis.materials;
-                matsAxis[0] = currentMatData._Material01;
+
+                if(currentMatData._Material02 != null)
+                {
+                    matsAxis[0] = currentMatData._Material02;
+                }
+                else
+                {
+                    matsAxis[0] = currentMatData._Material01;
+                }
+
                 renderLamasCoverAxis.materials = matsAxis;
             }
         }
@@ -2377,12 +2386,12 @@ public class ARObjectManager : MonoBehaviour
                 case E_ModelType.BAC_FabricCover_Novatrend: pool.transform.localPosition = new Vector3(0.2f, -0.023f, 0f); break;
                 case E_ModelType.BAC_FabricCover_SwissTop: pool.transform.localPosition = new Vector3(0.2f, -0.023f, 0f); break;
 
-                case E_ModelType.BAC_SlattedRollfix: pool.transform.localPosition = new Vector3(0f, 0f, 0f); break;
-                case E_ModelType.BAC_SlattedRonda: pool.transform.localPosition = new Vector3(0f, 0f, 0f); break;
-                case E_ModelType.BAC_SlattedLido: pool.transform.localPosition = new Vector3(0f, 0f, 0f); break;
-                case E_ModelType.BAC_SlattedAcoe: pool.transform.localPosition = new Vector3(0f, 0f, 0f); break;
-                case E_ModelType.BAC_SlattedAcoeCladding: pool.transform.localPosition = new Vector3(0f, 0f, 0f); break;
-                case E_ModelType.BAC_SlattedDavos: pool.transform.localPosition = new Vector3(0f, 0f, 0f); break;
+                case E_ModelType.BAC_SlattedRollfix: pool.transform.localPosition = new Vector3(0f, 0f, -0.033f); break;
+                case E_ModelType.BAC_SlattedRonda: pool.transform.localPosition = new Vector3(0f, 0f, -0.033f); break;
+                case E_ModelType.BAC_SlattedLido: pool.transform.localPosition = new Vector3(0f, 0f, -0.033f); break;
+                case E_ModelType.BAC_SlattedAcoe: pool.transform.localPosition = new Vector3(0f, 0f, -0.033f); break;
+                case E_ModelType.BAC_SlattedAcoeCladding: pool.transform.localPosition = new Vector3(0f, 0f, -0.033f); break;
+                case E_ModelType.BAC_SlattedDavos: pool.transform.localPosition = new Vector3(0f, 0f, -0.033f); break;
                 
                 case E_ModelType.BAC_IsolaRollfix: pool.transform.localPosition = new Vector3(0f, 0f, -0.033f); break;
                 case E_ModelType.BAC_IsolaAcoe: pool.transform.localPosition = new Vector3(0f, 0f, -0.033f); break;

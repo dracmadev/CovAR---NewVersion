@@ -534,7 +534,7 @@ MonoBehaviour:
   lamaPrefab: {fileID: 1687150204388616041, guid: 661455aa873b81d4dbf0b7314c7b0a95,
     type: 3}
   _sliderValue: 0
-  _lamasSize: 0.06
+  _lamasSize: 0.067
   _currentMaxDistance: 15
   _initKnotIndex: 9
   _endtKnotIndex: 11
@@ -1004,7 +1004,7 @@ PrefabInstance:
         type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 8ae03251c641c87429fd6554406163dd, type: 2}
+      objectReference: {fileID: 2100000, guid: 4f5fcbaabae5c8b4883e9662b0e5a89e, type: 2}
     - target: {fileID: 919132149155446097, guid: a4a21321fa583c949957597bfe046aec,
         type: 3}
       propertyPath: m_Name
@@ -2349,12 +2349,12 @@ PrefabInstance:
         type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 8ae03251c641c87429fd6554406163dd, type: 2}
+      objectReference: {fileID: 2100000, guid: 4f5fcbaabae5c8b4883e9662b0e5a89e, type: 2}
     - target: {fileID: -21781014715717741, guid: 9f7f54db911fe044da526df6fc0564d1,
         type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 7ff401ccce639194ba3ecb37e651ce5a, type: 2}
+      objectReference: {fileID: 2100000, guid: 4f5fcbaabae5c8b4883e9662b0e5a89e, type: 2}
     - target: {fileID: 215346454432353655, guid: 9f7f54db911fe044da526df6fc0564d1,
         type: 3}
       propertyPath: m_Layer
