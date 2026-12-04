@@ -14,6 +14,7 @@ public class SimpleMainMenuLoginBehaviour : MonoBehaviour
     [SerializeField] private CanvasGroup _LoginCG;
     [SerializeField] private CanvasGroup _SetCountryCG;
     [SerializeField] private HelperTextBehaviourScript _HelperText;
+    [SerializeField] private LoadingSliderBehaviourScript _LoadingSlider;
 
 
     private WebRequestManager _WebRequestManager;
@@ -64,7 +65,7 @@ public class SimpleMainMenuLoginBehaviour : MonoBehaviour
     {
         if (_WebRequestManager != null)
         {
-            _WebRequestManager.WR_Login(_EmailName.text, "", _HelperText, _LoginButton);
+            _WebRequestManager.WR_Login(_EmailName.text, "", _HelperText, _LoginButton, _LoadingSlider);
         }
 
     }

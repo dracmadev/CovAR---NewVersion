@@ -10,8 +10,9 @@ public class MainMenuLoginBehaviour : MonoBehaviour
     [SerializeField] private TMP_InputField _PasswordName;
     [SerializeField] private Button _LoginButton;
     [SerializeField] private HelperTextBehaviourScript _HelperText;
-    
-    
+    [SerializeField] private LoadingSliderBehaviourScript _LoadingSlider;
+
+
     private WebRequestManager _WebRequestManager;
 
     void Start()
@@ -29,6 +30,7 @@ public class MainMenuLoginBehaviour : MonoBehaviour
     
     void InitLoginBehaviour()
     {
+
         if (GameObject.FindGameObjectWithTag("WebRequestManager"))
         {
             _WebRequestManager = GameObject.FindGameObjectWithTag("WebRequestManager").GetComponent<WebRequestManager>();
@@ -58,7 +60,7 @@ public class MainMenuLoginBehaviour : MonoBehaviour
     {
         if (_WebRequestManager != null)
         {
-            _WebRequestManager.WR_Login(_EmailName.text, _PasswordName.text, _HelperText, _LoginButton);
+            _WebRequestManager.WR_Login(_EmailName.text, _PasswordName.text, _HelperText, _LoginButton, _LoadingSlider);
         }
 
     }

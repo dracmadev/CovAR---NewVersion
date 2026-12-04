@@ -161,13 +161,18 @@ public class WebRequestManager : MonoBehaviour
 
     ////////////////////////////////////////////////////////////// LOGIN ////////////////////////////////////////////////////////////////////
 
-    public void WR_Login(string email, string password, HelperTextBehaviourScript _HelperText, Button loginButton)
+    public void WR_Login(string email, string password, HelperTextBehaviourScript _HelperText, Button loginButton, LoadingSliderBehaviourScript _LoadingSlider)
     {
         if(!bDontUseLoginWithInternet)
         {
             loginButton.gameObject.SetActive(false);
             _HelperText.ShowLoginCorrectMessage("LoginWait");
-            StartCoroutine(WR_LoginCoroutine(email, password, _HelperText, loginButton));
+            
+            _LoadingSlider.ShowLoadingSlider();
+            _LoadingSlider.SetLoadingStep(1);
+
+            StartCoroutine(WR_GetCompanyByLeadsAndLoginCoroutine(email, _HelperText, loginButton, _LoadingSlider));
+            //StartCoroutine(WR_LoginCoroutine(email, password, _HelperText, loginButton));
         }
         else
         {
@@ -176,7 +181,7 @@ public class WebRequestManager : MonoBehaviour
       
     }
 
-    IEnumerator WR_LoginAstralpoolCoroutine(string email, string password, HelperTextBehaviourScript _HelperText, Button loginButton)
+    IEnumerator WR_LoginAstralpoolCoroutine(string email, string password, HelperTextBehaviourScript _HelperText, Button loginButton, LoadingSliderBehaviourScript _LoadingSlider)
     {
         if (email != "")
         {
@@ -184,7 +189,9 @@ public class WebRequestManager : MonoBehaviour
             form.AddField("correo", email);
             //form.AddField("loginPass", password);
 
-            if(_SimpleMainMenuLoginBehaviour != null)
+            _HelperText.ShowLoginCorrectMessage("AstralpoolWait");
+
+            if (_SimpleMainMenuLoginBehaviour != null)
             {
                 _SimpleMainMenuLoginBehaviour.SetLoginCGState(false);
             }
@@ -210,8 +217,16 @@ public class WebRequestManager : MonoBehaviour
 
                     if (echo.StartsWith("loginCorrecto"))
                     {
-                        //_HUDManagerScript.OnClickMoveToScene("Scene_ARScene");
-                        WR_GetCountry();
+                        //Loading State 3
+
+                        if(_LoadingSlider != null)
+                        {
+                            _LoadingSlider.SetLoadingStep(3);
+                        }
+
+                        _HelperText.ShowLoginCorrectMessage("ARWait");
+                        _HUDManagerScript.OnClickMoveToScene("Scene_ARScene");
+                        //WR_GetCountry(_LoadingSlider);
                         loginButton.gameObject.SetActive(true);
                     }
                     else if (echo == "loginIncorrecto")
@@ -239,13 +254,15 @@ public class WebRequestManager : MonoBehaviour
         }
     }
 
-    IEnumerator WR_LoginBacPoolSystemCoroutine(string email, string password, HelperTextBehaviourScript _HelperText, Button loginButton)
+    IEnumerator WR_LoginBacPoolSystemCoroutine(string email, string password, HelperTextBehaviourScript _HelperText, Button loginButton, LoadingSliderBehaviourScript _LoadingSlider)
     {
         if (email != "" )
         {
             WWWForm form = new WWWForm();
             form.AddField("correo", email);
             //form.AddField("loginPass", password);
+
+            _HelperText.ShowLoginCorrectMessage("BACPoolWait");
 
             if (_SimpleMainMenuLoginBehaviour != null)
             {
@@ -274,7 +291,15 @@ public class WebRequestManager : MonoBehaviour
                     if (echo.StartsWith("loginCorrecto"))
                     {
                         //_HUDManagerScript.OnClickMoveToScene("Scene_ARScene");
-                        WR_GetCountry();
+
+                        if(_LoadingSlider != null)
+                        {
+                            _LoadingSlider.SetLoadingStep(3);
+                        }
+
+                        //WR_GetCountry(_LoadingSlider);
+                        _HelperText.ShowLoginCorrectMessage("ARWait");
+                        _HUDManagerScript.OnClickMoveToScene("Scene_ARScene");
                         loginButton.gameObject.SetActive(true);
                     }
                     else if (echo == "loginIncorrecto")
@@ -297,7 +322,7 @@ public class WebRequestManager : MonoBehaviour
         }
     }
 
-    IEnumerator WR_LoginCoroutine(string email, string password, HelperTextBehaviourScript _HelperText, Button loginButton)
+    IEnumerator WR_LoginCoroutine(string email, string password, HelperTextBehaviourScript _HelperText, Button loginButton, LoadingSliderBehaviourScript _LoadingSlider)
     {
         
         StartCoroutine(WR_GetCompanyByLeadsCoroutine(email, _HelperText));
@@ -306,12 +331,12 @@ public class WebRequestManager : MonoBehaviour
         if (_CurrentAppCompany == E_CompanyType.Astralpool)
         {
             Debug.Log("Login user from -> Astralpool");
-            StartCoroutine(WR_LoginAstralpoolCoroutine(email, password, _HelperText, loginButton));
+            StartCoroutine(WR_LoginAstralpoolCoroutine(email, password, _HelperText, loginButton, _LoadingSlider));
         }
         else if (_CurrentAppCompany == E_CompanyType.BACPoolSystems)
         {
             Debug.Log("Login user from -> BACPoolSystems");
-            StartCoroutine(WR_LoginBacPoolSystemCoroutine(email, password, _HelperText, loginButton));
+            StartCoroutine(WR_LoginBacPoolSystemCoroutine(email, password, _HelperText, loginButton, _LoadingSlider));
         }
         else
         {
@@ -370,7 +395,7 @@ public class WebRequestManager : MonoBehaviour
         }
     }
 
-    IEnumerator WR_GetCompanyByLeadsAndLoginCoroutine(string email, HelperTextBehaviourScript _HelperText, Button loginButton)
+    IEnumerator WR_GetCompanyByLeadsAndLoginCoroutine(string email, HelperTextBehaviourScript _HelperText, Button loginButton, LoadingSliderBehaviourScript _LoadingSlider)
     {
         if (email != "")
         {
@@ -393,14 +418,26 @@ public class WebRequestManager : MonoBehaviour
 
                     if (echo.StartsWith("Astralpool"))
                     {
+                        //Loading State 2
+                        if (_LoadingSlider != null)
+                        {
+                            _LoadingSlider.SetLoadingStep(2);
+                        }
+                       
                         _CurrentAppCompany = E_CompanyType.Astralpool;
-                        WR_LoginAstralpoolCoroutine(email, "", _HelperText, loginButton);
+                        StartCoroutine(WR_LoginAstralpoolCoroutine(email, "", _HelperText, loginButton, _LoadingSlider));
                         Debug.Log("[MISSATGE DE PHP] Login -> " + www.downloadHandler.text);
                     }
                     else if (echo == "BACPoolSystems")
                     {
+                        //Loading State 2
+                        if (_LoadingSlider != null)
+                        {
+                            _LoadingSlider.SetLoadingStep(2);
+                        }
+
                         _CurrentAppCompany = E_CompanyType.BACPoolSystems;
-                        WR_LoginBacPoolSystemCoroutine(email, "", _HelperText, loginButton);
+                        StartCoroutine(WR_LoginBacPoolSystemCoroutine(email, "", _HelperText, loginButton, _LoadingSlider));
                         Debug.Log("[MISSATGE DE PHP] Login -> " + www.downloadHandler.text);
                     }
                     else if (echo == "NotInLeads")
@@ -1164,12 +1201,12 @@ public class WebRequestManager : MonoBehaviour
 
     /////////////////////////////////////////////////////////// COUNTRY BEHAVIOUR ////////////////////////////////////////////////////////////
 
-    public void WR_GetCountry()
+    public void WR_GetCountry(LoadingSliderBehaviourScript _LoadingSlider)
     {
-        StartCoroutine(GetCountryCoroutine());
+        StartCoroutine(GetCountryCoroutine( _LoadingSlider));
     }
 
-    IEnumerator GetCountryCoroutine()
+    IEnumerator GetCountryCoroutine(LoadingSliderBehaviourScript _LoadingSlider)
     {
         WWWForm form = new WWWForm();
 
@@ -1204,6 +1241,8 @@ public class WebRequestManager : MonoBehaviour
                 }
                 else if (responseText == "IsCorrect")
                 {
+                    //Loading State 4
+                  
                    
                     _HUDManagerScript.OnClickMoveToScene("Scene_ARScene");
                   
