@@ -1,89 +1,157 @@
-using Assets.SimpleLocalization.Scripts;
-using UnityEngine;
-using TMPro;
 using System;
 using System.Collections.Generic;
+using Assets.SimpleLocalization.Scripts;
+using TMPro;
+using UnityEngine;
 
 public class LocalizationController : MonoBehaviour
 {
     [SerializeField] private TMP_Dropdown _LanguageDropdown;
+    
+    private WebRequestManager _WebRequestManager;
+
     private const string LangKey = "Language";
+    private const string Spanish = "Spanish";
+    private const string French = "French";
+    private const string German = "Deutsch";
+
+    private static readonly string[] AllLanguages = { Spanish, French, German };
+    private static readonly string[] AstralpoolLanguages = { Spanish, French };
+    private static readonly string[] BacLanguages = { Spanish, German };
+
+    private E_CompanyType _currentCompany;
+    private string[] _availableLanguages = AllLanguages;
 
     private void Awake()
     {
         LocalizationManager.Read();
-
-        if (PlayerPrefs.HasKey(LangKey))
-        {
-            string savedLang = PlayerPrefs.GetString(LangKey);
-            LocalizationManager.Language = savedLang;
-        }
-        else
-        {
-            E_LanguageEnum systemLang = ConvertSystemLanguage(Application.systemLanguage);
-            LocalizationManager.Language = systemLang.ToString();
-            PlayerPrefs.SetString(LangKey, LocalizationManager.Language);
-            PlayerPrefs.Save();
-        }
     }
 
     private void Start()
     {
-        // 1. Configurem les opcions del Dropdown directament per codi 
-        // per assegurar-nos que no depenem del que hi hagi escrit a l'inspector.
-        ConfigurarDropdownVisual();
+        if (_WebRequestManager == null)
+        {
+            GameObject managerObject = GameObject.FindGameObjectWithTag("WebRequestManager");
 
-        // 2. Sincronitzem el valor actual del joc amb el Dropdown
-        _LanguageDropdown.value = GetDropdownIndexFromLanguage(LocalizationManager.Language);
-        _LanguageDropdown.RefreshShownValue();
+            if (managerObject != null)
+                _WebRequestManager = managerObject.GetComponent<WebRequestManager>();
+        }
+
+        string language = PlayerPrefs.GetString(LangKey, GetSystemLanguage());
+        RefreshLanguages(GetCompany(), language);
 
         _LanguageDropdown.onValueChanged.AddListener(OnDropdownValueChanged);
     }
 
-    private void ConfigurarDropdownVisual()
+    private void LateUpdate()
     {
-        _LanguageDropdown.ClearOptions();
+        E_CompanyType company = GetCompany();
 
-        // Creem la llista de textos exactament com vols que els vegi el jugador
-        List<string> opcionsVisuals = new List<string>
+        if (company != _currentCompany)
+            RefreshLanguages(company, LocalizationManager.Language);
+    }
+
+    private void OnDestroy()
+    {
+        if (_LanguageDropdown != null)
+            _LanguageDropdown.onValueChanged.RemoveListener(OnDropdownValueChanged);
+    }
+
+    private E_CompanyType GetCompany()
+    {
+        return _WebRequestManager != null
+            ? _WebRequestManager.GetCurrentCompany()
+            : E_CompanyType.None;
+    }
+
+    private void RefreshLanguages(E_CompanyType company, string language)
+    {
+        _currentCompany = company;
+
+        switch (company)
         {
-            "Español", // Posició 0 -> Correspòn a E_LanguageEnum.Spanish
-            "Français" // Posició 1 -> Correspòn a E_LanguageEnum.French
-            //"English"   // Posició 2 -> Correspòn a E_LanguageEnum.English
-        };
+            case E_CompanyType.Astralpool:
+                _availableLanguages = AstralpoolLanguages;
 
-        _LanguageDropdown.AddOptions(opcionsVisuals);
+                if (language == German)
+                    language = French;
+
+                break;
+
+            case E_CompanyType.BACPoolSystems:
+                _availableLanguages = BacLanguages;
+
+                if (language == French)
+                    language = German;
+
+                break;
+
+            default:
+                _availableLanguages = AllLanguages;
+                break;
+        }
+
+        int selectedIndex = Array.IndexOf(_availableLanguages, language);
+        if (selectedIndex < 0)
+            selectedIndex = 0;
+
+        var labels = new List<string>(_availableLanguages.Length);
+        foreach (string languageKey in _availableLanguages)
+            labels.Add(GetLanguageLabel(languageKey));
+
+        _LanguageDropdown.ClearOptions();
+        _LanguageDropdown.AddOptions(labels);
+        _LanguageDropdown.SetValueWithoutNotify(selectedIndex);
+        _LanguageDropdown.RefreshShownValue();
+
+        ApplyLanguage(_availableLanguages[selectedIndex]);
     }
 
     private void OnDropdownValueChanged(int index)
     {
-        // L'índex de la llista (0, 1, 2) coincideix amb el valor de l'enum (Spanish, French, English)
-        E_LanguageEnum selectedLang = (E_LanguageEnum)index;
-
-        LocalizationManager.Language = selectedLang.ToString(); // "Spanish", "French" o "English"
-        PlayerPrefs.SetString(LangKey, LocalizationManager.Language);
-        PlayerPrefs.Save();
+        if (index >= 0 && index < _availableLanguages.Length)
+            ApplyLanguage(_availableLanguages[index]);
     }
 
-    private E_LanguageEnum ConvertSystemLanguage(SystemLanguage sysLang)
+    private void ApplyLanguage(string language)
     {
-        switch (sysLang)
+        if (LocalizationManager.Language != language)
+            LocalizationManager.Language = language;
+
+        if (PlayerPrefs.GetString(LangKey) != language)
         {
-            case SystemLanguage.Spanish: return E_LanguageEnum.Spanish;
-            case SystemLanguage.French: return E_LanguageEnum.French;
-            case SystemLanguage.English: return E_LanguageEnum.English;
-            default: return E_LanguageEnum.Spanish;
+            PlayerPrefs.SetString(LangKey, language);
+            PlayerPrefs.Save();
         }
     }
 
-    private int GetDropdownIndexFromLanguage(string langStr)
+    private static string GetSystemLanguage()
     {
-        foreach (E_LanguageEnum lang in Enum.GetValues(typeof(E_LanguageEnum)))
+        switch (Application.systemLanguage)
         {
-            if (lang.ToString() == langStr)
-                return (int)lang;
-        }
+            case SystemLanguage.French:
+                return French;
 
-        return (int)E_LanguageEnum.Spanish;
+            case SystemLanguage.German:
+                return German;
+
+            default:
+                return Spanish;
+        }
+    }
+
+    private static string GetLanguageLabel(string language)
+    {
+        switch (language)
+        {
+            case French:
+                return "Français";
+
+            case German:
+                return "Deutsch";
+
+            default:
+                return "Español";
+        }
     }
 }

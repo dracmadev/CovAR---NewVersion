@@ -13502,7 +13502,7 @@ PrefabInstance:
     - target: {fileID: 4119744908315512554, guid: 637fa19fd7bd58b43b79a64872cc775e,
         type: 3}
       propertyPath: m_Options.m_Options.Array.size
-      value: 2
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4119744908315512554, guid: 637fa19fd7bd58b43b79a64872cc775e,
         type: 3}
@@ -13517,7 +13517,7 @@ PrefabInstance:
     - target: {fileID: 4119744908315512554, guid: 637fa19fd7bd58b43b79a64872cc775e,
         type: 3}
       propertyPath: m_Options.m_Options.Array.data[2].m_Text
-      value: English
+      value: Deutsch
       objectReference: {fileID: 0}
     - target: {fileID: 8591500357592114150, guid: 637fa19fd7bd58b43b79a64872cc775e,
         type: 3}
