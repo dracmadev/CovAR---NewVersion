@@ -9,7 +9,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7220983778720019567}
-  m_Layer: 0
+  - component: {fileID: 2020915353805121641}
+  m_Layer: 3
   m_Name: P_Pool
   m_TagString: PoolObj
   m_Icon: {fileID: 0}
@@ -32,6 +33,27 @@ Transform:
   - {fileID: 2263436772896524610}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &2020915353805121641
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 522519068147965715}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 3.0855808, y: 1.5697366, z: 4.9015055}
+  m_Center: {x: 1.1535566, y: -0.7955745, z: 2.162108}
 --- !u!1001 &1793539575540395689
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -95,6 +117,11 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: a031f4bf20884464ebe117e4f93301dd, type: 2}
+    - target: {fileID: -8496469370957413936, guid: 9cfc8ec1ee75c9d49a780dc618f31a6a,
+        type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: -5900020965596589597, guid: 9cfc8ec1ee75c9d49a780dc618f31a6a,
         type: 3}
       propertyPath: m_CastShadows
@@ -110,6 +137,16 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 65db1786f472c574388ceac902d8c177, type: 2}
+    - target: {fileID: -4892746726154417830, guid: 9cfc8ec1ee75c9d49a780dc618f31a6a,
+        type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 416008003233759586, guid: 9cfc8ec1ee75c9d49a780dc618f31a6a,
+        type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 416008003233759586, guid: 9cfc8ec1ee75c9d49a780dc618f31a6a,
         type: 3}
       propertyPath: m_StaticEditorFlags
@@ -119,6 +156,16 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: piscina Star4
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 9cfc8ec1ee75c9d49a780dc618f31a6a,
+        type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5183305052811364304, guid: 9cfc8ec1ee75c9d49a780dc618f31a6a,
+        type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 5183305052811364304, guid: 9cfc8ec1ee75c9d49a780dc618f31a6a,
         type: 3}
@@ -145,6 +192,11 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: d50a431b0ed2ba348bc613801492ac86, type: 2}
+    - target: {fileID: 7542582142080030628, guid: 9cfc8ec1ee75c9d49a780dc618f31a6a,
+        type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 7542582142080030628, guid: 9cfc8ec1ee75c9d49a780dc618f31a6a,
         type: 3}
       propertyPath: m_IsActive

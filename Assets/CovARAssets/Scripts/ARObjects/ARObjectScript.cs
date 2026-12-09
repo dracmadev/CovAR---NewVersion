@@ -92,6 +92,8 @@ public class ARObjectScript : MonoBehaviour
     private int _rotationTouchId;
     private float _rotationStartScreenX;
     private Vector3 _rotationStartLocalEuler;
+    private Vector3 _rotationPivotLocal;
+    private Vector3 _rotationPivotWorld;
 
 
     void Start()
@@ -643,6 +645,9 @@ public class ARObjectScript : MonoBehaviour
                 _rotationTouchId = fingerId;
                 _rotationStartScreenX = position.x;
                 _rotationStartLocalEuler = transform.localEulerAngles;
+
+                _rotationPivotWorld = GetRotationPivotWorld();
+                _rotationPivotLocal = transform.InverseTransformPoint(_rotationPivotWorld);
             }
 
             if (fingerId != _rotationTouchId)
@@ -654,6 +659,10 @@ public class ARObjectScript : MonoBehaviour
             Vector3 angles = _rotationStartLocalEuler;
             angles.y += deltaYaw;
             transform.localRotation = Quaternion.Euler(angles);
+
+            Vector3 pivotAfterRotation = transform.TransformPoint(_rotationPivotLocal);
+            transform.position += _rotationPivotWorld - pivotAfterRotation;
+
 
             // El teu slider fa servir: angleY = (0.5 - valor) * 360.
             GameObject sliderObj = GetSliderFromSpecificSubPanel("RotationSubPanel");
@@ -678,6 +687,30 @@ public class ARObjectScript : MonoBehaviour
         _directDragOffset = transform.position - ray.GetPoint(distance);
         _isDirectRotating = false;
         return true;
+    }
+
+    private Vector3 GetRotationPivotWorld()
+    {
+        Bounds bounds = new Bounds();
+        bool hasBounds = false;
+
+        foreach (var meshRenderer in GetComponentsInChildren<MeshRenderer>())
+        {
+            if (!meshRenderer.enabled)
+                continue;
+
+            if (hasBounds)
+            {
+                bounds.Encapsulate(meshRenderer.bounds);
+            }
+            else
+            {
+                bounds = meshRenderer.bounds;
+                hasBounds = true;
+            }
+        }
+
+        return hasBounds ? bounds.center : transform.position;
     }
 
     //////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
