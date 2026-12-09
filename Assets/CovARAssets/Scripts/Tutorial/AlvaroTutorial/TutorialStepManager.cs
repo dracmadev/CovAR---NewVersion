@@ -781,6 +781,9 @@ public class TutorialStepManager : MonoBehaviour
             //
         }
 
+       
+        _ARObjectManager.SetCurrentProductData(_ARObjectManager.GetFirstProductFromCurrentCompany(_ARObjectManager.GetCurrentCompanyData()));
+
         _ARObjectManager.GetCovARObjectData()._CurrentARObjectLenght = 1f;
         _ARObjectManager.GetCovARObjectData()._CurrentLamasLenght = 0f;
 
