@@ -30476,7 +30476,7 @@ PrefabInstance:
     - target: {fileID: 637800780948965299, guid: 6a8805973c58daf469b067cd51c81d3e,
         type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 0.80000055
       objectReference: {fileID: 0}
     - target: {fileID: 681000937215416687, guid: 6a8805973c58daf469b067cd51c81d3e,
         type: 3}
@@ -30911,7 +30911,7 @@ PrefabInstance:
     - target: {fileID: 3034118549610567703, guid: 6a8805973c58daf469b067cd51c81d3e,
         type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 0.00006866455
+      value: 0.00016784668
       objectReference: {fileID: 0}
     - target: {fileID: 3115699016487500144, guid: 6a8805973c58daf469b067cd51c81d3e,
         type: 3}
@@ -31251,7 +31251,7 @@ PrefabInstance:
     - target: {fileID: 5312568492450694667, guid: 6a8805973c58daf469b067cd51c81d3e,
         type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5427190483297323241, guid: 6a8805973c58daf469b067cd51c81d3e,
         type: 3}
@@ -32825,7 +32825,7 @@ PrefabInstance:
     - target: {fileID: 8071904694417302531, guid: ddb84d2d07734214b9bb92a48a42db9c,
         type: 3}
       propertyPath: m_fontSize
-      value: 60
+      value: 61.7
       objectReference: {fileID: 0}
     - target: {fileID: 8071904694417302531, guid: ddb84d2d07734214b9bb92a48a42db9c,
         type: 3}
@@ -32840,12 +32840,17 @@ PrefabInstance:
     - target: {fileID: 8071904694417302531, guid: ddb84d2d07734214b9bb92a48a42db9c,
         type: 3}
       propertyPath: m_margin.y
-      value: 11.9725895
+      value: 2.9528694
       objectReference: {fileID: 0}
     - target: {fileID: 8071904694417302531, guid: ddb84d2d07734214b9bb92a48a42db9c,
         type: 3}
       propertyPath: m_margin.z
       value: 73.49301
+      objectReference: {fileID: 0}
+    - target: {fileID: 8071904694417302531, guid: ddb84d2d07734214b9bb92a48a42db9c,
+        type: 3}
+      propertyPath: m_fontSizeMin
+      value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 8159779993556133181, guid: ddb84d2d07734214b9bb92a48a42db9c,
         type: 3}
