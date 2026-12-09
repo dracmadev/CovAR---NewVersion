@@ -13891,7 +13891,7 @@ PrefabInstance:
     - target: {fileID: 213928923290442935, guid: bd942c569a0a4464a9caf6470401ecda,
         type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
-      value: TravelToPanel
+      value: OnClickOpenCatalog
       objectReference: {fileID: 0}
     - target: {fileID: 213928923290442935, guid: bd942c569a0a4464a9caf6470401ecda,
         type: 3}
@@ -14213,7 +14213,7 @@ PrefabInstance:
     - target: {fileID: 213928923290442935, guid: bd942c569a0a4464a9caf6470401ecda,
         type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
-      value: TravelToPanel
+      value: OnClickOpenCatalog
       objectReference: {fileID: 0}
     - target: {fileID: 213928923290442935, guid: bd942c569a0a4464a9caf6470401ecda,
         type: 3}
@@ -22936,7 +22936,7 @@ PrefabInstance:
     - target: {fileID: 213928923290442935, guid: bd942c569a0a4464a9caf6470401ecda,
         type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
-      value: TravelToPanel
+      value: OnClickOpenCatalog
       objectReference: {fileID: 0}
     - target: {fileID: 213928923290442935, guid: bd942c569a0a4464a9caf6470401ecda,
         type: 3}
@@ -28981,6 +28981,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 213928923290442935, guid: bd942c569a0a4464a9caf6470401ecda,
         type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[3].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 213928923290442935, guid: bd942c569a0a4464a9caf6470401ecda,
+        type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 535968442}
@@ -28996,6 +29001,11 @@ PrefabInstance:
       objectReference: {fileID: 1564187791}
     - target: {fileID: 213928923290442935, guid: bd942c569a0a4464a9caf6470401ecda,
         type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[3].m_Target
+      value: 
+      objectReference: {fileID: 1564187791}
+    - target: {fileID: 213928923290442935, guid: bd942c569a0a4464a9caf6470401ecda,
+        type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
       value: 2
       objectReference: {fileID: 0}
@@ -29006,17 +29016,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 213928923290442935, guid: bd942c569a0a4464a9caf6470401ecda,
         type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[3].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 213928923290442935, guid: bd942c569a0a4464a9caf6470401ecda,
+        type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: SetCurrentARObjectState
       objectReference: {fileID: 0}
     - target: {fileID: 213928923290442935, guid: bd942c569a0a4464a9caf6470401ecda,
         type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
-      value: TravelToPanel
+      value: OnClickOpenCatalog
       objectReference: {fileID: 0}
     - target: {fileID: 213928923290442935, guid: bd942c569a0a4464a9caf6470401ecda,
         type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_MethodName
+      value: OnClickForceHideButtonToStartState
+      objectReference: {fileID: 0}
+    - target: {fileID: 213928923290442935, guid: bd942c569a0a4464a9caf6470401ecda,
+        type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[3].m_MethodName
       value: OnClickForceHideButtonToStartState
       objectReference: {fileID: 0}
     - target: {fileID: 213928923290442935, guid: bd942c569a0a4464a9caf6470401ecda,
@@ -29032,6 +29052,11 @@ PrefabInstance:
     - target: {fileID: 213928923290442935, guid: bd942c569a0a4464a9caf6470401ecda,
         type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_TargetAssemblyTypeName
+      value: UIBehaviourComponent, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 213928923290442935, guid: bd942c569a0a4464a9caf6470401ecda,
+        type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[3].m_TargetAssemblyTypeName
       value: UIBehaviourComponent, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 213928923290442935, guid: bd942c569a0a4464a9caf6470401ecda,
@@ -29052,6 +29077,11 @@ PrefabInstance:
     - target: {fileID: 213928923290442935, guid: bd942c569a0a4464a9caf6470401ecda,
         type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 213928923290442935, guid: bd942c569a0a4464a9caf6470401ecda,
+        type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 769612299945119369, guid: bd942c569a0a4464a9caf6470401ecda,

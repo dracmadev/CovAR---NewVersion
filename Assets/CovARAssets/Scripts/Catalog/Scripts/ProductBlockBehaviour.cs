@@ -52,6 +52,7 @@ public class ProductBlockBehaviour : MonoBehaviour
 
     void SetupProductDropdown()
     {
+
         if (_productDropdown == null || _IncomingProductList == null || _IncomingProductList.Length == 0) return;
 
         // Netejem les opcions 

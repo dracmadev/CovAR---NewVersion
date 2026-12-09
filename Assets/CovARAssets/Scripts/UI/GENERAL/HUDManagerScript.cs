@@ -948,9 +948,33 @@ public class HUDManagerScript : MonoBehaviour
 
 
     ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
-    
 
- 
+
+    //////////////////////////////////////////////////////////////////////// CATALOG BEHAVIOUR /////////////////////////////////////////////////////////////////////
+    
+    public void OnClickOpenCatalog(string panelName)
+    {
+        GameObject panel = GetUIPanelByName(panelName);
+
+        if (panel != null)
+        {
+            CatalogManager catalogManager = panel.GetComponentInChildren<CatalogManager>(true);
+
+            if (catalogManager != null)
+            {
+                catalogManager.InitCatalog();
+            }
+            else
+            {
+                Debug.LogWarning("No s'ha trobat cap CatalogManager dins de " + panelName);
+            }
+
+            TravelToPanel(panelName);
+        }
+    }
+
+
+    ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
 
 }

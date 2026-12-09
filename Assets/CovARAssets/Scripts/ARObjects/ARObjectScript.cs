@@ -561,6 +561,11 @@ public class ARObjectScript : MonoBehaviour
                 primaryTouch.position.ReadValue(),
                 true,
                 primaryTouch.touchId.ReadValue());
+
+            if (_isDirectDragging)
+            {
+                HandleDirectTouchRotation(arCamera, primaryTouch.position.ReadValue());
+            }
         }
         else if (mouse != null &&
                  mouse.leftButton.wasPressedThisFrame &&

@@ -8,12 +8,14 @@ public class LoadingSliderBehaviourScript : MonoBehaviour
 {
     private const float FadeDuration = 0.3f;
     private const float StepDuration = 0.15f;
+    private const float DriftDuration = 5f;
+    private const float DriftAmount = 0.02f;
 
     private static readonly Vector2[] StepRanges =
     {
         new Vector2(0.10f, 0.25f), // 1. Comença el login
         new Vector2(0.40f, 0.65f), // 2. Companyia identificada
-        new Vector2(1f, 1f)        // 3. Preparat per entrar a l'escena AR
+        new Vector2(1f, 1f)       // 3. Preparat per entrar a l'escena AR
     };
 
     private Slider _slider;
@@ -91,14 +93,28 @@ public class LoadingSliderBehaviourScript : MonoBehaviour
         );
 
         _progressTween?.Kill();
-        _progressTween = DOTween.To(
+
+        Sequence progress = DOTween.Sequence();
+        progress.SetUpdate(true);
+
+        progress.Append(DOTween.To(
+            () => _slider.normalizedValue,
+            value => _slider.normalizedValue = value,
+            target,
+            StepDuration
+        ).SetEase(Ease.OutSine));
+
+        if (step < StepRanges.Length)
+        {
+            progress.Append(DOTween.To(
                 () => _slider.normalizedValue,
                 value => _slider.normalizedValue = value,
-                target,
-                StepDuration
-            )
-            .SetEase(Ease.OutSine)
-            .SetUpdate(true);
+                target + DriftAmount,
+                DriftDuration
+            ).SetEase(Ease.Linear));
+        }
+
+        _progressTween = progress;
 
         if (step == StepRanges.Length)
         {
