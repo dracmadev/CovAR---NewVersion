@@ -118,4 +118,33 @@ public class ProductBlockBehaviour : MonoBehaviour
             _modelBlockUI.InitCatalogModelBlock(modelsArray, firstModel);
         }
     }
+
+    public void RefreshDropdownLanguageOptions()
+    {
+        if (_productDropdown == null ||
+            _IncomingProductList == null ||
+            _IncomingProductList.Length == 0)
+        {
+            return;
+        }
+
+        int selectedIndex = Mathf.Clamp(
+            _productDropdown.value, 0, _IncomingProductList.Length - 1);
+
+        var options = new List<TMP_Dropdown.OptionData>(_IncomingProductList.Length);
+
+        foreach (St_Product product in _IncomingProductList)
+        {
+            options.Add(new TMP_Dropdown.OptionData
+            {
+                text = LocalizationManager.Localize(product._ProductKey),
+                image = product._ProductSprite
+            });
+        }
+
+        _productDropdown.ClearOptions();
+        _productDropdown.AddOptions(options);
+        _productDropdown.SetValueWithoutNotify(selectedIndex);
+        _productDropdown.RefreshShownValue();
+    }
 }

@@ -43,7 +43,7 @@ public class TutorialStepManager : MonoBehaviour
     [SerializeField] private GameObject _HideRightButtons;
     [SerializeField] private GameObject _SettingsButton;
     [SerializeField] private GameObject _RestartButton;
-
+    [SerializeField] private GameObject _CloseCatalogButton;
 
     HUDManagerScript _HUDManagerScript;
     ARObjectManager _ARObjectManager;
@@ -398,14 +398,25 @@ public class TutorialStepManager : MonoBehaviour
 
                 break;
             case E_TutorialActions.OnShowCatalogProductPart:
+
+                SetButtonsState("CloseCatalogButton", false);
+
                 _CatalogButton.GetComponent<Button>().onClick.RemoveListener(OnClickContinueButton);
                 _InitProductData = _ARObjectManager.GetCurrentProductData();
                 break;
             case E_TutorialActions.OnShowCatalogModelPart:
+
+
+                SetButtonsState("CloseCatalogButton", false);
+
+
                 _InitModelData = _ARObjectManager.GetCurrentModelData();
                 break;
             case E_TutorialActions.OnShowCatalogMaterialPart:
                 _InitMaterialData = _ARObjectManager.GetCurrentMaterialData();
+                
+                SetButtonsState("CloseCatalogButton", false);
+
                 if (_HUDManagerScript != null)
                 {
                     if (_HUDManagerScript.GetCurrentPanelOnScreenName() != "CatalogPanel")
@@ -696,6 +707,9 @@ public class TutorialStepManager : MonoBehaviour
             case "HideRightButtons": _HideRightButtons.GetComponent<UIBehaviourComponent>().InitNotAviableFeatureBehaviour(state); break;
             case "SettingsButton": _SettingsButton.GetComponent<UIBehaviourComponent>().InitNotAviableFeatureBehaviour(state); break;
             case "RestartButton":_RestartButton.GetComponent<UIBehaviourComponent>().InitNotAviableFeatureBehaviour(state); break;
+            case "CloseCatalogButton": _CloseCatalogButton.GetComponent<UIBehaviourComponent>().InitNotAviableFeatureBehaviour(state);
+                                       _CloseCatalogButton.gameObject.SetActive(state);
+                break;
             case "All": //_MoveObjButton.GetComponent<UIBehaviourComponent>().InitNotAviableFeatureBehaviour(state);
                 _RotateObjButton.GetComponent<UIBehaviourComponent>().InitNotAviableFeatureBehaviour(state);
                 _SetObjLenghtButton.GetComponent<UIBehaviourComponent>().InitNotAviableFeatureBehaviour(state);
@@ -717,7 +731,8 @@ public class TutorialStepManager : MonoBehaviour
                 _CatalogButton.GetComponent<UIBehaviourComponent>().SetStateOfOnClickAnim(false);
                 _CreatePoolButton.GetComponent<UIBehaviourComponent>().SetStateOfOnClickAnim(false);
                 _RestartButton.GetComponent<UIBehaviourComponent>().SetStateOfOnClickAnim(false);
-
+                _CloseCatalogButton.GetComponent<UIBehaviourComponent>().InitNotAviableFeatureBehaviour(state);
+                _CloseCatalogButton.gameObject.SetActive(state);
                 break;
        }
     }

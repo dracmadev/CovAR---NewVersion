@@ -2996,6 +2996,12 @@ RectTransform:
     type: 3}
   m_PrefabInstance: {fileID: 173279839}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &182173475 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3684276039591381344, guid: 6a8805973c58daf469b067cd51c81d3e,
+    type: 3}
+  m_PrefabInstance: {fileID: 1848355331101592649}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &216509347
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4974,6 +4980,7 @@ MonoBehaviour:
   _HideRightButtons: {fileID: 2017690906}
   _SettingsButton: {fileID: 493208624}
   _RestartButton: {fileID: 1620333912}
+  _CloseCatalogButton: {fileID: 182173475}
 --- !u!1 &337937567 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4705606922033062158, guid: ddb84d2d07734214b9bb92a48a42db9c,
@@ -31037,6 +31044,11 @@ PrefabInstance:
         type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3684276039591381344, guid: 6a8805973c58daf469b067cd51c81d3e,
+        type: 3}
+      propertyPath: m_Name
+      value: P_CloseCatalogButton
       objectReference: {fileID: 0}
     - target: {fileID: 3794488555007183488, guid: 6a8805973c58daf469b067cd51c81d3e,
         type: 3}

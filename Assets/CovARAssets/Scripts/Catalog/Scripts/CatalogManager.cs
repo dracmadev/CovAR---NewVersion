@@ -77,6 +77,7 @@ public class CatalogManager : MonoBehaviour
         {
             Debug.LogWarning("No s'ha pogut inicialitzar el Product Block perquè la referència és null.");
         }
+
         if (_ModelBlock != null)
         {
             _ModelBlock.InitModelBlockBehaviour();
@@ -92,6 +93,18 @@ public class CatalogManager : MonoBehaviour
         else
         {
             Debug.LogWarning("No s'ha pogut inicialitzar el Material Block perquè la referència és null.");
+        }
+    }
+
+    public void RefreshProductDropdown()
+    {
+        if (_ProductBlock != null)
+        {
+            _ProductBlock.RefreshDropdownLanguageOptions();
+        }
+        else
+        {
+            Debug.LogWarning("No s'ha pogut inicialitzar el Product Block perquè la referència és null.");
         }
     }
 

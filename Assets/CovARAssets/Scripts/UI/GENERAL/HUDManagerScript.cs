@@ -962,7 +962,7 @@ public class HUDManagerScript : MonoBehaviour
 
             if (catalogManager != null)
             {
-                catalogManager.InitCatalog();
+               catalogManager.RefreshProductDropdown();
             }
             else
             {
