@@ -17,7 +17,7 @@ public class LocalizationController : MonoBehaviour
 
     private static readonly string[] AllLanguages = { Spanish, French, German };
     private static readonly string[] AstralpoolLanguages = { Spanish, French };
-    private static readonly string[] BacLanguages = { Spanish, German };
+    private static readonly string[] BacLanguages = { German };
 
     private E_CompanyType _currentCompany;
     private string[] _availableLanguages = AllLanguages;
