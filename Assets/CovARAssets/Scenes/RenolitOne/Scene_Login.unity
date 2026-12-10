@@ -7299,6 +7299,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3009414211044975818, guid: 637fa19fd7bd58b43b79a64872cc775e,
         type: 3}
+      propertyPath: m_text
+      value: "Espa\xF1a"
+      objectReference: {fileID: 0}
+    - target: {fileID: 3009414211044975818, guid: 637fa19fd7bd58b43b79a64872cc775e,
+        type: 3}
       propertyPath: m_fontSize
       value: 80
       objectReference: {fileID: 0}
